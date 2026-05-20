@@ -1,60 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="geometricPrecision">
-  <defs>
-    <radialGradient id="bg-grad" cx="40%" cy="35%" r="70%">
-      <stop offset="0%" stop-color="#3D2952"/>
-      <stop offset="100%" stop-color="#160E20"/>
-    </radialGradient>
-    <radialGradient id="face-grad" cx="42%" cy="35%" r="65%">
-      <stop offset="0%" stop-color="#EAD9AC"/>
-      <stop offset="100%" stop-color="#C9A96E"/>
-    </radialGradient>
-    <radialGradient id="ear-grad" cx="40%" cy="30%" r="70%">
-      <stop offset="0%" stop-color="#D6BD85"/>
-      <stop offset="100%" stop-color="#A8813A"/>
-    </radialGradient>
-  </defs>
-
   <!-- Background -->
-  <rect width="32" height="32" rx="7" fill="url(#bg-grad)"/>
+  <rect width="32" height="32" rx="6" fill="#160E20"/>
 
-  <!-- Golden border -->
-  <rect x="1" y="1" width="30" height="30" rx="6.5"
-        fill="none" stroke="#C9A96E" stroke-width="0.7" opacity="0.45"/>
+  <!-- Card -->
+  <rect x="7" y="4.5" width="18" height="23" rx="2.5"
+        fill="#221535" stroke="#C9A96E" stroke-width="1.1"/>
 
-  <!-- Ears (behind face) -->
-  <circle cx="8.5"  cy="10" r="5.2" fill="url(#ear-grad)"/>
-  <circle cx="23.5" cy="10" r="5.2" fill="url(#ear-grad)"/>
-  <!-- Ear inner (dark) -->
-  <circle cx="8.5"  cy="10" r="2.9" fill="#2A1B38"/>
-  <circle cx="23.5" cy="10" r="2.9" fill="#2A1B38"/>
+  <!-- Header divider -->
+  <line x1="7" y1="12" x2="25" y2="12"
+        stroke="#C9A96E" stroke-width="0.8" opacity="0.65"/>
 
-  <!-- Face -->
-  <circle cx="16" cy="19" r="10.5" fill="url(#face-grad)"/>
-
-  <!-- Eye patches (dark golden-panda markings) -->
-  <ellipse cx="11.2" cy="17" rx="2.8" ry="3.3"
-           fill="#2A1B38" transform="rotate(-12 11.2 17)"/>
-  <ellipse cx="20.8" cy="17" rx="2.8" ry="3.3"
-           fill="#2A1B38" transform="rotate(12 20.8 17)"/>
-
-  <!-- Irises -->
-  <circle cx="11.2" cy="16.8" r="1.5" fill="#C9A96E"/>
-  <circle cx="20.8" cy="16.8" r="1.5" fill="#C9A96E"/>
-  <!-- Pupils -->
-  <circle cx="11.5" cy="17"   r="0.8" fill="#160E20"/>
-  <circle cx="21.1" cy="17"   r="0.8" fill="#160E20"/>
-  <!-- Eye shine -->
-  <circle cx="10.9" cy="16.3" r="0.35" fill="white" opacity="0.85"/>
-  <circle cx="20.5" cy="16.3" r="0.35" fill="white" opacity="0.85"/>
-
-  <!-- Nose -->
-  <ellipse cx="16" cy="22" rx="2.4" ry="1.7" fill="#3D2952"/>
-  <!-- Nose highlight -->
-  <ellipse cx="15.2" cy="21.4" rx="0.7" ry="0.45"
-           fill="#C9A96E" opacity="0.35"/>
-
-  <!-- Mouth -->
-  <path d="M14 24 Q16 26 18 24"
-        fill="none" stroke="#3D2952"
-        stroke-width="0.9" stroke-linecap="round"/>
+  <!-- Text lines -->
+  <line x1="10.5" y1="16.5" x2="21.5" y2="16.5"
+        stroke="#C9A96E" stroke-width="0.75" opacity="0.5"/>
+  <line x1="11.5" y1="19.5" x2="20.5" y2="19.5"
+        stroke="#C9A96E" stroke-width="0.7"  opacity="0.35"/>
+  <line x1="13"   y1="22.5" x2="19"   y2="22.5"
+        stroke="#C9A96E" stroke-width="0.65" opacity="0.22"/>
 </svg>

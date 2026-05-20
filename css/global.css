@@ -7,40 +7,40 @@
 
 /* ── Color Palette ──────────────────────────────────────── */
 :root {
-  /* Primary — Mauve */
-  --c-primary:        #7B4F6E;
-  --c-primary-lt:     #A67B96;
-  --c-primary-dk:     #5A3651;
-  --c-primary-bg:     #F5EDF2;
-  --c-primary-muted:  #D4B8CC;
+  /* Primary — Steel Blue */
+  --c-primary:        #4F7FA5;
+  --c-primary-lt:     #7A9DBF;
+  --c-primary-dk:     #2E5F82;
+  --c-primary-bg:     #EAF1F8;
+  --c-primary-muted:  #AECADD;
 
-  /* Gold — Champagne */
-  --c-gold:           #C9A96E;
-  --c-gold-lt:        #E8D5A3;
-  --c-gold-dk:        #9A7740;
-  --c-gold-bg:        #FBF5E6;
-  --c-gold-muted:     #EFE0B8;
+  /* Silver — Platinum (Bodas accent) */
+  --c-gold:           #AAB9CC;
+  --c-gold-lt:        #C8D4E3;
+  --c-gold-dk:        #6A7E96;
+  --c-gold-bg:        #EDF1F6;
+  --c-gold-muted:     #BEC9D8;
 
-  /* Rose / Blush */
-  --c-rose:           #E07B8A;
-  --c-blush:          #F5C5CE;
-  --c-blush-lt:       #FBE8EC;
+  /* Accent — Ice Blue */
+  --c-rose:           #5E91BA;
+  --c-blush:          #A8C4DA;
+  --c-blush-lt:       #DDEAF4;
 
-  /* Dark */
-  --c-dark:           #160E20;
-  --c-dark-mid:       #2A1B38;
-  --c-dark-soft:      #3D2952;
+  /* Dark — Near-black blue */
+  --c-dark:           #080C14;
+  --c-dark-mid:       #0D1624;
+  --c-dark-soft:      #182336;
 
-  /* Light / Cream */
-  --c-cream:          #FDF8F3;
-  --c-cream-mid:      #F5EDE3;
-  --c-cream-dk:       #EDE0D4;
+  /* Light — Cool whites */
+  --c-cream:          #F4F7FB;
+  --c-cream-mid:      #EAEDF5;
+  --c-cream-dk:       #D6DCE8;
 
   /* Text */
-  --c-text:           #2A1B38;
-  --c-text-mid:       #5A4570;
-  --c-text-lt:        #8B7A9A;
-  --c-text-muted:     #B5A8C0;
+  --c-text:           #0F1625;
+  --c-text-mid:       #374568;
+  --c-text-lt:        #607898;
+  --c-text-muted:     #94A6BE;
   --c-white:          #FFFFFF;
 
   /* ── Typography ────────────────────────────────────── */
@@ -60,12 +60,12 @@
   --r-xl:   24px; --r-2xl:  36px;  --r-full: 9999px;
 
   /* ── Shadows ────────────────────────────────────────── */
-  --sh-sm:   0 2px  8px rgba(90, 54, 81, 0.08);
-  --sh-md:   0 4px 20px rgba(90, 54, 81, 0.14);
-  --sh-lg:   0 8px 40px rgba(90, 54, 81, 0.18);
-  --sh-xl:   0 16px 60px rgba(90, 54, 81, 0.24);
-  --sh-gold: 0 6px 28px rgba(201, 169, 110, 0.35);
-  --sh-rose: 0 6px 28px rgba(224, 123, 138, 0.30);
+  --sh-sm:   0 2px  8px rgba(8, 20, 50, 0.08);
+  --sh-md:   0 4px 20px rgba(8, 20, 50, 0.13);
+  --sh-lg:   0 8px 40px rgba(8, 20, 50, 0.18);
+  --sh-xl:   0 16px 60px rgba(8, 20, 50, 0.24);
+  --sh-gold: 0 6px 28px rgba(106, 148, 185, 0.32);
+  --sh-rose: 0 6px 28px rgba(79, 127, 165, 0.30);
 
   /* ── Transitions ────────────────────────────────────── */
   --t-fast:   150ms ease;

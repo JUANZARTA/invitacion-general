@@ -26,6 +26,7 @@
   <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
     <div class="nav-container">
       <a href="#" class="nav-logo" aria-label="Golden Panda — Inicio">
+        <img src="img/logo.png" alt="Golden Panda" class="logo-img">
         <span class="logo-script">Golden</span>
         <span class="logo-text">Panda</span>
       </a>
@@ -133,7 +134,9 @@
       <div class="services-grid">
 
         <a href="#quince" class="service-card service-card--quince reveal-left">
-          <div class="service-card-bg" aria-hidden="true"></div>
+          <div class="service-card-bg" aria-hidden="true">
+            <img src="img/15.jpeg" alt="" loading="lazy">
+          </div>
           <div class="service-card-content">
             <div class="service-icon" aria-hidden="true">
               <i data-lucide="sparkles"></i>
@@ -145,7 +148,9 @@
         </a>
 
         <a href="#bodas" class="service-card service-card--bodas reveal-right">
-          <div class="service-card-bg" aria-hidden="true"></div>
+          <div class="service-card-bg" aria-hidden="true">
+            <img src="img/boda.png" alt="" loading="lazy">
+          </div>
           <div class="service-card-content">
             <div class="service-icon" aria-hidden="true">
               <i data-lucide="gem"></i>
@@ -234,65 +239,62 @@
 
           <!-- Básico -->
           <div class="plan-card reveal-left">
-            <div class="plan-badge">Básico</div>
+            <h3 class="plan-name">Básico</h3>
             <div class="plan-price">
-              <span class="price-label">Desde</span>
-              <span class="price-amount">$XX.XXX</span>
+              <span class="price-amount">$149.000</span>
               <span class="price-note">COP</span>
             </div>
             <ul class="plan-features" aria-label="Características del plan Básico">
-              <li><i data-lucide="check"></i> Diseño personalizado</li>
-              <li><i data-lucide="check"></i> Animación de entrada</li>
-              <li><i data-lucide="check"></i> Información del evento</li>
-              <li><i data-lucide="check"></i> Link compartible</li>
-              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
-              <li class="disabled"><i data-lucide="x"></i> Galería de fotos</li>
-              <li class="disabled"><i data-lucide="x"></i> Música de fondo</li>
-              <li class="disabled"><i data-lucide="x"></i> Mapa interactivo</li>
+              <li><i data-lucide="check"></i> Diseño estándar</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva</li>
+              <li><i data-lucide="check"></i> Galería de fotos básica</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 24 horas</li>
             </ul>
-            <a href="#contacto" class="btn-plan btn-plan--basic">Solicitar</a>
+            <a href="#contacto" class="btn-plan btn-plan--basic">Quiero este plan</a>
           </div>
 
           <!-- Estándar -->
           <div class="plan-card plan-card--featured reveal-up">
-            <div class="plan-badge badge--featured">Más elegido <i data-lucide="star"></i></div>
+            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
+            <h3 class="plan-name">Estándar</h3>
             <div class="plan-price">
-              <span class="price-label">Desde</span>
-              <span class="price-amount">$XX.XXX</span>
+              <span class="price-amount">$179.000</span>
               <span class="price-note">COP</span>
             </div>
             <ul class="plan-features" aria-label="Características del plan Estándar">
-              <li><i data-lucide="check"></i> Diseño personalizado premium</li>
-              <li><i data-lucide="check"></i> Animaciones múltiples</li>
-              <li><i data-lucide="check"></i> Información del evento</li>
-              <li><i data-lucide="check"></i> Link compartible</li>
-              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
-              <li><i data-lucide="check"></i> Galería de fotos (hasta 10)</li>
+              <li><i data-lucide="check"></i> Diseño personalizado</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva</li>
+              <li><i data-lucide="check"></i> Galería de fotos</li>
               <li><i data-lucide="check"></i> Música de fondo</li>
-              <li class="disabled"><i data-lucide="x"></i> Mapa interactivo</li>
+              <li><i data-lucide="check"></i> QR para subir fotos de la fiesta</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 48 horas</li>
             </ul>
-            <a href="#contacto" class="btn-plan btn-plan--featured">Solicitar</a>
+            <a href="#contacto" class="btn-plan btn-plan--featured">Quiero este plan</a>
           </div>
 
           <!-- Premium -->
           <div class="plan-card reveal-right">
-            <div class="plan-badge badge--premium">Premium <i data-lucide="crown"></i></div>
+            <h3 class="plan-name">Premium</h3>
             <div class="plan-price">
-              <span class="price-label">Desde</span>
-              <span class="price-amount">$XX.XXX</span>
+              <span class="price-amount">$229.000</span>
               <span class="price-note">COP</span>
             </div>
             <ul class="plan-features" aria-label="Características del plan Premium">
-              <li><i data-lucide="check"></i> Diseño exclusivo a medida</li>
-              <li><i data-lucide="check"></i> Animaciones premium</li>
-              <li><i data-lucide="check"></i> Información del evento</li>
-              <li><i data-lucide="check"></i> Link compartible</li>
-              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
-              <li><i data-lucide="check"></i> Galería ilimitada de fotos</li>
-              <li><i data-lucide="check"></i> Música de fondo personalizada</li>
-              <li><i data-lucide="check"></i> Mapa interactivo</li>
+              <li><i data-lucide="check"></i> Diseño premium exclusivo</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva</li>
+              <li><i data-lucide="check"></i> Carrusel de fotos con animaciones</li>
+              <li><i data-lucide="check"></i> Música de fondo</li>
+              <li><i data-lucide="check"></i> Mapa de ubicación</li>
+              <li><i data-lucide="check"></i> QR para subir fotos de la fiesta</li>
+              <li><i data-lucide="check"></i> Formulario de sugerencia de canciones</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Pieza gráfica para compartir por WhatsApp</li>
+              <li><i data-lucide="check"></i> Mensaje personalizado</li>
+              <li><i data-lucide="check"></i> Entrega en 3 días</li>
             </ul>
-            <a href="#contacto" class="btn-plan btn-plan--premium">Solicitar</a>
+            <a href="#contacto" class="btn-plan btn-plan--premium">Quiero este plan</a>
           </div>
 
         </div>
@@ -374,65 +376,62 @@
 
           <!-- Básico -->
           <div class="plan-card plan-card--gold reveal-left">
-            <div class="plan-badge">Básico</div>
+            <h3 class="plan-name">Básico</h3>
             <div class="plan-price">
-              <span class="price-label">Desde</span>
-              <span class="price-amount">$XX.XXX</span>
+              <span class="price-amount">$149.000</span>
               <span class="price-note">COP</span>
             </div>
             <ul class="plan-features" aria-label="Características del plan Básico bodas">
-              <li><i data-lucide="check"></i> Diseño personalizado</li>
-              <li><i data-lucide="check"></i> Datos del evento completos</li>
-              <li><i data-lucide="check"></i> Link compartible</li>
-              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
-              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
-              <li class="disabled"><i data-lucide="x"></i> Historia de amor</li>
-              <li class="disabled"><i data-lucide="x"></i> Galería de fotos</li>
-              <li class="disabled"><i data-lucide="x"></i> Música de fondo</li>
+              <li><i data-lucide="check"></i> Diseño estándar</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva</li>
+              <li><i data-lucide="check"></i> Galería de fotos básica</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 24 horas</li>
             </ul>
-            <a href="#contacto" class="btn-plan btn-plan--basic">Solicitar</a>
+            <a href="#contacto" class="btn-plan btn-plan--basic">Consultar plan</a>
           </div>
 
-          <!-- Estándar -->
+          <!-- Plata -->
           <div class="plan-card plan-card--gold plan-card--featured reveal-up">
-            <div class="plan-badge badge--featured">Más elegido <i data-lucide="star"></i></div>
+            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
+            <h3 class="plan-name">Plata</h3>
             <div class="plan-price">
-              <span class="price-label">Desde</span>
-              <span class="price-amount">$XX.XXX</span>
+              <span class="price-amount">$179.000</span>
               <span class="price-note">COP</span>
             </div>
-            <ul class="plan-features" aria-label="Características del plan Estándar bodas">
-              <li><i data-lucide="check"></i> Diseño personalizado premium</li>
-              <li><i data-lucide="check"></i> Datos del evento completos</li>
-              <li><i data-lucide="check"></i> Link compartible</li>
-              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
-              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
-              <li><i data-lucide="check"></i> Historia de amor</li>
-              <li><i data-lucide="check"></i> Galería de fotos (hasta 10)</li>
-              <li class="disabled"><i data-lucide="x"></i> Música de fondo</li>
+            <ul class="plan-features" aria-label="Características del plan Plata bodas">
+              <li><i data-lucide="check"></i> Diseño personalizado</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva</li>
+              <li><i data-lucide="check"></i> Galería de fotos</li>
+              <li><i data-lucide="check"></i> Música de fondo</li>
+              <li><i data-lucide="check"></i> QR para subir fotos de la celebración</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 48 horas</li>
             </ul>
-            <a href="#contacto" class="btn-plan btn-plan--featured">Solicitar</a>
+            <a href="#contacto" class="btn-plan btn-plan--featured">Consultar plan</a>
           </div>
 
-          <!-- Premium -->
+          <!-- Diamante -->
           <div class="plan-card plan-card--gold reveal-right">
-            <div class="plan-badge badge--premium">Premium <i data-lucide="crown"></i></div>
+            <h3 class="plan-name">Diamante</h3>
             <div class="plan-price">
-              <span class="price-label">Desde</span>
-              <span class="price-amount">$XX.XXX</span>
+              <span class="price-amount">$229.000</span>
               <span class="price-note">COP</span>
             </div>
-            <ul class="plan-features" aria-label="Características del plan Premium bodas">
-              <li><i data-lucide="check"></i> Diseño exclusivo a medida</li>
-              <li><i data-lucide="check"></i> Datos del evento completos</li>
-              <li><i data-lucide="check"></i> Link compartible</li>
-              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
-              <li><i data-lucide="check"></i> Cuenta regresiva premium</li>
-              <li><i data-lucide="check"></i> Historia de amor completa</li>
-              <li><i data-lucide="check"></i> Galería ilimitada de fotos</li>
-              <li><i data-lucide="check"></i> Música de fondo personalizada</li>
+            <ul class="plan-features" aria-label="Características del plan Diamante bodas">
+              <li><i data-lucide="check"></i> Diseño exclusivo premium</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva</li>
+              <li><i data-lucide="check"></i> Carrusel de fotos con animaciones</li>
+              <li><i data-lucide="check"></i> Música de fondo</li>
+              <li><i data-lucide="check"></i> Mapa de ubicación</li>
+              <li><i data-lucide="check"></i> QR para subir fotos de la celebración</li>
+              <li><i data-lucide="check"></i> Sugerencia de canciones</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Pieza gráfica para WhatsApp</li>
+              <li><i data-lucide="check"></i> Mensaje personalizado</li>
+              <li><i data-lucide="check"></i> Entrega en 3 días</li>
             </ul>
-            <a href="#contacto" class="btn-plan btn-plan--premium">Solicitar</a>
+            <a href="#contacto" class="btn-plan btn-plan--premium">Consultar plan</a>
           </div>
 
         </div>
@@ -449,10 +448,10 @@
 
       <div class="section-header reveal-up">
         <p class="section-tag">Nuestro proceso</p>
-        <h2 id="proceso-heading" class="section-title" style="color: var(--c-white);">
-          ¿Cómo <span class="text-script" style="color: var(--c-blush);">funciona</span>?
+        <h2 id="proceso-heading" class="section-title">
+          ¿Cómo <span class="text-script">funciona</span>?
         </h2>
-        <p class="section-desc" style="color: rgba(255,255,255,0.5);">
+        <p class="section-desc">
           Desde que nos contactás hasta que compartís tu invitación, acompañamos cada paso.
         </p>
       </div>
@@ -494,6 +493,15 @@
         </div>
 
       </div>
+
+      <div class="process-express reveal-up">
+        <i data-lucide="zap"></i>
+        <div>
+          <strong>Servicio prioritario</strong>
+          <span>Si tenés urgencia, sacamos tu invitación más rápido por un adicional de $59.000 COP.</span>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -510,7 +518,7 @@
           <span class="text-script" style="color: var(--c-blush);">invitación perfecta</span>
         </h2>
         <p class="cta-desc">
-          Escribinos y en menos de 24 horas te enviamos una propuesta personalizada sin compromiso.
+          Escribinos y en menos de 24 horas te estaremos respondiendo.
         </p>
         <div class="cta-actions">
           <a href="https://wa.me/573128622945"
@@ -518,9 +526,6 @@
              target="_blank"
              rel="noopener noreferrer">
             <i data-lucide="message-circle"></i> Escribinos por WhatsApp
-          </a>
-          <a href="mailto:contacto@goldenpanda.com" class="btn btn-email">
-            <i data-lucide="mail"></i> Enviar un correo
           </a>
         </div>
       </div>
@@ -534,33 +539,22 @@
     <div class="container">
       <div class="footer-inner">
 
-        <div class="footer-brand">
-          <a href="#" class="nav-logo" aria-label="Golden Panda — Inicio">
-            <span class="logo-script">Golden</span>
-            <span class="logo-text">Panda</span>
-          </a>
-          <p>Invitaciones virtuales únicas para tus momentos más especiales. Diseño, amor y magia en cada pixel.</p>
-        </div>
+        <a href="#" class="nav-logo" aria-label="Golden Panda — Inicio">
+          <span class="logo-script">Golden</span>
+          <span class="logo-text">Panda</span>
+        </a>
 
         <nav class="footer-links" aria-label="Links del footer">
-          <h5>Servicios</h5>
           <a href="#quince">Quinceañeras</a>
           <a href="#bodas">Bodas</a>
           <a href="#proceso">¿Cómo funciona?</a>
           <a href="#contacto">Contacto</a>
         </nav>
 
-        <div class="footer-social">
-          <h5>Seguinos</h5>
-          <a href="#" aria-label="Instagram de Golden Panda">Instagram</a>
-          <a href="#" aria-label="TikTok de Golden Panda">TikTok</a>
-          <a href="https://wa.me/573128622945" aria-label="WhatsApp de Golden Panda" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        </div>
-
       </div>
 
       <div class="footer-bottom">
-        <p>© 2025 Golden Panda — Invitaciones Virtuales. Todos los derechos reservados.</p>
+        <p>© 2026 · Desarrollado por Juan Camilo Zarta Campo &nbsp;|&nbsp; GOLDEN PANDA</p>
       </div>
     </div>
   </footer>

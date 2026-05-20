@@ -32,10 +32,10 @@
 
   const count  = 28;
   const colors = [
-    'rgba(245, 197, 206, 0.55)',
-    'rgba(201, 169, 110, 0.35)',
-    'rgba(255, 255, 255, 0.20)',
-    'rgba(164, 117, 150, 0.40)',
+    'rgba(168, 196, 218, 0.50)',
+    'rgba(120, 158, 195, 0.32)',
+    'rgba(255, 255, 255, 0.16)',
+    'rgba(90, 130, 168, 0.38)',
   ];
 
   for (let i = 0; i < count; i++) {
@@ -67,9 +67,9 @@
   if (!container) return;
 
   const blobs = [
-    { size: 500, x: 15, y: 25, color: 'rgba(123, 79, 110, 0.18)', delay: 0 },
-    { size: 380, x: 75, y: 60, color: 'rgba(201, 169, 110, 0.10)', delay: 3 },
-    { size: 260, x: 50, y: 80, color: 'rgba(224, 123, 138, 0.12)', delay: 6 },
+    { size: 500, x: 15, y: 25, color: 'rgba(47, 95, 140, 0.16)', delay: 0 },
+    { size: 380, x: 75, y: 60, color: 'rgba(120, 158, 195, 0.10)', delay: 3 },
+    { size: 260, x: 50, y: 80, color: 'rgba(168, 200, 228, 0.10)', delay: 6 },
   ];
 
   blobs.forEach(b => {

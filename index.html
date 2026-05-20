@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Invitaciones virtuales únicas para quinceañeras y bodas. Diseños animados, personalizados y elegantes que emocionan a tus invitados.">
+  <title>Golden Panda — Invitaciones Virtuales</title>
+
+  <!-- Favicon -->
+  <link rel="icon"             type="image/svg+xml" href="img/favicon.svg">
+  <link rel="icon"             type="image/svg+xml" href="img/favicon.svg" sizes="any">
+  <link rel="apple-touch-icon"                      href="img/favicon.svg">
+  <meta name="theme-color" content="#160E20">
+  <meta name="msapplication-TileColor" content="#160E20">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="Golden Panda — Inicio">
+        <span class="logo-script">Golden</span>
+        <span class="logo-text">Panda</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#quince">Quinceañeras</a></li>
+        <li><a href="#bodas">Bodas</a></li>
+        <li><a href="#proceso">¿Cómo funciona?</a></li>
+        <li><a href="#contacto" class="btn-nav">Contactanos</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════ -->
+  <section id="hero" class="hero" aria-label="Portada">
+    <div class="hero-bg">
+      <div class="hero-blobs"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-petals" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-tag reveal-fade">Invitaciones Virtuales Premium</p>
+
+      <h1 class="hero-title reveal-up">
+        Cada historia merece
+        <span class="hero-script">una invitación única</span>
+      </h1>
+
+      <p class="hero-subtitle reveal-up delay-1">
+        Diseñamos experiencias digitales animadas para tus momentos más especiales.
+        Invitaciones que emocionan antes de que empiece la fiesta.
+      </p>
+
+      <div class="hero-actions reveal-up delay-2">
+        <a href="#quince" class="btn btn-primary">
+          <i data-lucide="sparkles"></i> Ver Quinceañeras
+        </a>
+        <a href="#bodas" class="btn btn-secondary">
+          <i data-lucide="gem"></i> Ver Bodas
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Descubrí más</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       ABOUT BRIEF
+  ══════════════════════════════════════════════ -->
+  <section class="about-brief" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-inner">
+
+        <div class="about-text reveal-left">
+          <p class="section-tag">Nuestra propuesta</p>
+          <h2 id="about-heading" class="section-title">
+            Invitaciones que <span class="text-script">emocionan</span>
+          </h2>
+          <p>
+            Creamos experiencias digitales únicas para cada evento.
+            Combinamos diseño de alta calidad, animaciones fluidas y
+            la historia de cada familia para crear una invitación que
+            no es solo un mensaje — es el primer abrazo que reciben tus invitados.
+          </p>
+        </div>
+
+        <div class="about-stats reveal-right">
+          <div class="stat-item">
+            <span class="stat-number">+200</span>
+            <span class="stat-label">Invitaciones creadas</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Clientes satisfechos</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">2</span>
+            <span class="stat-label">Especialidades únicas</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       SERVICES OVERVIEW
+  ══════════════════════════════════════════════ -->
+  <section id="servicios" class="services-overview" aria-label="Nuestros servicios">
+    <div class="container">
+      <div class="services-grid">
+
+        <a href="#quince" class="service-card service-card--quince reveal-left">
+          <div class="service-card-bg" aria-hidden="true"></div>
+          <div class="service-card-content">
+            <div class="service-icon" aria-hidden="true">
+              <i data-lucide="sparkles"></i>
+            </div>
+            <h3>Quinceañeras</h3>
+            <p>Invitaciones mágicas que celebran el inicio de una nueva etapa con colores vibrantes y animaciones especiales.</p>
+            <span class="service-cta">Ver detalles <i data-lucide="arrow-right"></i></span>
+          </div>
+        </a>
+
+        <a href="#bodas" class="service-card service-card--bodas reveal-right">
+          <div class="service-card-bg" aria-hidden="true"></div>
+          <div class="service-card-content">
+            <div class="service-icon" aria-hidden="true">
+              <i data-lucide="gem"></i>
+            </div>
+            <h3>Bodas</h3>
+            <p>Elegancia y sofisticación para el día más importante. Diseños atemporales que enamoran desde el primer vistazo.</p>
+            <span class="service-cta">Ver detalles <i data-lucide="arrow-right"></i></span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       QUINCEAÑERAS SECTION
+  ══════════════════════════════════════════════ -->
+  <section id="quince" class="event-section event-section--quince" aria-labelledby="quince-heading">
+    <div class="section-decoration" aria-hidden="true">
+      <div class="deco-circle deco-circle--1"></div>
+      <div class="deco-circle deco-circle--2"></div>
+    </div>
+
+    <div class="container">
+
+      <!-- Header -->
+      <div class="section-header reveal-up">
+        <p class="section-tag tag--quince">Para ellas</p>
+        <h2 id="quince-heading" class="section-title">
+          Invitaciones de <span class="text-script">Quinceañeras</span>
+        </h2>
+        <p class="section-desc">
+          Diseños mágicos que celebran el inicio de una nueva etapa. Cada invitación
+          cuenta la historia única de la quinceañera con animaciones, música y
+          detalles que emocionan a cada invitado.
+        </p>
+      </div>
+
+      <!-- Features -->
+      <div class="features-grid" role="list" aria-label="Características incluidas">
+        <div class="feature-item reveal-up" role="listitem">
+          <div class="feature-icon" aria-hidden="true"><i data-lucide="wand-2"></i></div>
+          <h4>Animaciones personalizadas</h4>
+          <p>Efectos visuales diseñados especialmente para cada historia</p>
+        </div>
+        <div class="feature-item reveal-up delay-1" role="listitem">
+          <div class="feature-icon" aria-hidden="true"><i data-lucide="music"></i></div>
+          <h4>Música de fondo</h4>
+          <p>La canción favorita de la quinceañera como fondo musical</p>
+        </div>
+        <div class="feature-item reveal-up delay-2" role="listitem">
+          <div class="feature-icon" aria-hidden="true"><i data-lucide="camera"></i></div>
+          <h4>Galería de fotos</h4>
+          <p>Sus momentos más especiales integrados en la invitación</p>
+        </div>
+        <div class="feature-item reveal-up delay-3" role="listitem">
+          <div class="feature-icon" aria-hidden="true"><i data-lucide="map-pin"></i></div>
+          <h4>Mapa interactivo</h4>
+          <p>Ubicación integrada para que ningún invitado se pierda</p>
+        </div>
+      </div>
+
+      <!-- Example -->
+      <div class="examples-block reveal-up">
+        <h3>Mirá nuestro ejemplo en vivo</h3>
+        <p>Explorá una invitación real que hemos creado y conocé la calidad de nuestro trabajo.</p>
+        <a href="https://juanzarta.github.io/invitacion-15-general/"
+           class="btn-example-cta"
+           target="_blank"
+           rel="noopener noreferrer">
+          <i data-lucide="external-link"></i>
+          <div>
+            <strong>Ver invitación de ejemplo</strong>
+            <span>Quinceañeras — Abre en una nueva pestaña</span>
+          </div>
+          <i data-lucide="arrow-right" class="cta-arrow"></i>
+        </a>
+      </div>
+
+      <!-- Plans -->
+      <div class="plans-block">
+        <h3 class="plans-title reveal-up">Nuestros <span class="text-script">Planes</span></h3>
+        <p class="plans-subtitle reveal-up delay-1">Elegí el paquete que mejor se adapte a tu celebración</p>
+
+        <div class="plans-grid">
+
+          <!-- Básico -->
+          <div class="plan-card reveal-left">
+            <div class="plan-badge">Básico</div>
+            <div class="plan-price">
+              <span class="price-label">Desde</span>
+              <span class="price-amount">$XX.XXX</span>
+              <span class="price-note">COP</span>
+            </div>
+            <ul class="plan-features" aria-label="Características del plan Básico">
+              <li><i data-lucide="check"></i> Diseño personalizado</li>
+              <li><i data-lucide="check"></i> Animación de entrada</li>
+              <li><i data-lucide="check"></i> Información del evento</li>
+              <li><i data-lucide="check"></i> Link compartible</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
+              <li class="disabled"><i data-lucide="x"></i> Galería de fotos</li>
+              <li class="disabled"><i data-lucide="x"></i> Música de fondo</li>
+              <li class="disabled"><i data-lucide="x"></i> Mapa interactivo</li>
+            </ul>
+            <a href="#contacto" class="btn-plan btn-plan--basic">Solicitar</a>
+          </div>
+
+          <!-- Estándar -->
+          <div class="plan-card plan-card--featured reveal-up">
+            <div class="plan-badge badge--featured">Más elegido <i data-lucide="star"></i></div>
+            <div class="plan-price">
+              <span class="price-label">Desde</span>
+              <span class="price-amount">$XX.XXX</span>
+              <span class="price-note">COP</span>
+            </div>
+            <ul class="plan-features" aria-label="Características del plan Estándar">
+              <li><i data-lucide="check"></i> Diseño personalizado premium</li>
+              <li><i data-lucide="check"></i> Animaciones múltiples</li>
+              <li><i data-lucide="check"></i> Información del evento</li>
+              <li><i data-lucide="check"></i> Link compartible</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
+              <li><i data-lucide="check"></i> Galería de fotos (hasta 10)</li>
+              <li><i data-lucide="check"></i> Música de fondo</li>
+              <li class="disabled"><i data-lucide="x"></i> Mapa interactivo</li>
+            </ul>
+            <a href="#contacto" class="btn-plan btn-plan--featured">Solicitar</a>
+          </div>
+
+          <!-- Premium -->
+          <div class="plan-card reveal-right">
+            <div class="plan-badge badge--premium">Premium <i data-lucide="crown"></i></div>
+            <div class="plan-price">
+              <span class="price-label">Desde</span>
+              <span class="price-amount">$XX.XXX</span>
+              <span class="price-note">COP</span>
+            </div>
+            <ul class="plan-features" aria-label="Características del plan Premium">
+              <li><i data-lucide="check"></i> Diseño exclusivo a medida</li>
+              <li><i data-lucide="check"></i> Animaciones premium</li>
+              <li><i data-lucide="check"></i> Información del evento</li>
+              <li><i data-lucide="check"></i> Link compartible</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
+              <li><i data-lucide="check"></i> Galería ilimitada de fotos</li>
+              <li><i data-lucide="check"></i> Música de fondo personalizada</li>
+              <li><i data-lucide="check"></i> Mapa interactivo</li>
+            </ul>
+            <a href="#contacto" class="btn-plan btn-plan--premium">Solicitar</a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       BODAS SECTION
+  ══════════════════════════════════════════════ -->
+  <section id="bodas" class="event-section event-section--bodas" aria-labelledby="bodas-heading">
+    <div class="section-decoration" aria-hidden="true">
+      <div class="deco-ring deco-ring--1"></div>
+      <div class="deco-ring deco-ring--2"></div>
+    </div>
+
+    <div class="container">
+
+      <!-- Header -->
+      <div class="section-header reveal-up">
+        <p class="section-tag tag--bodas">Para ellos</p>
+        <h2 id="bodas-heading" class="section-title">
+          Invitaciones de <span class="text-script-gold">Bodas</span>
+        </h2>
+        <p class="section-desc">
+          Elegancia y amor en cada detalle. Diseñamos la invitación perfecta para que
+          el preludio a su gran día sea tan especial como la celebración misma.
+        </p>
+      </div>
+
+      <!-- Features -->
+      <div class="features-grid" role="list" aria-label="Características incluidas">
+        <div class="feature-item reveal-up" role="listitem">
+          <div class="feature-icon" aria-hidden="true"><i data-lucide="heart"></i></div>
+          <h4>Historia de amor</h4>
+          <p>Un espacio para contar cómo se conocieron y enamoraron</p>
+        </div>
+        <div class="feature-item reveal-up delay-1" role="listitem">
+          <div class="feature-icon" aria-hidden="true"><i data-lucide="timer"></i></div>
+          <h4>Cuenta regresiva</h4>
+          <p>Timer animado con los días que faltan para el gran día</p>
+        </div>
+        <div class="feature-item reveal-up delay-2" role="listitem">
+          <div class="feature-icon" aria-hidden="true"><i data-lucide="palette"></i></div>
+          <h4>Diseño atemporal</h4>
+          <p>Estilos clásicos y modernos que nunca pasan de moda</p>
+        </div>
+        <div class="feature-item reveal-up delay-3" role="listitem">
+          <div class="feature-icon" aria-hidden="true"><i data-lucide="share-2"></i></div>
+          <h4>Fácil de compartir</h4>
+          <p>Un link único para compartir por WhatsApp, redes y correo</p>
+        </div>
+      </div>
+
+      <!-- Example -->
+      <div class="examples-block reveal-up">
+        <h3>Mirá nuestro ejemplo en vivo</h3>
+        <p>Invitaciones reales diseñadas con elegancia para el día más especial.</p>
+        <a href="https://juanzarta.github.io/invitacion-boda-general/"
+           class="btn-example-cta btn-example-cta--gold"
+           target="_blank"
+           rel="noopener noreferrer">
+          <i data-lucide="external-link"></i>
+          <div>
+            <strong>Ver invitación de ejemplo</strong>
+            <span>Bodas — Abre en una nueva pestaña</span>
+          </div>
+          <i data-lucide="arrow-right" class="cta-arrow"></i>
+        </a>
+      </div>
+
+      <!-- Plans -->
+      <div class="plans-block">
+        <h3 class="plans-title reveal-up">Nuestros <span class="text-script-gold">Planes</span></h3>
+        <p class="plans-subtitle reveal-up delay-1">El inicio de su historia merece el mejor diseño</p>
+
+        <div class="plans-grid">
+
+          <!-- Básico -->
+          <div class="plan-card plan-card--gold reveal-left">
+            <div class="plan-badge">Básico</div>
+            <div class="plan-price">
+              <span class="price-label">Desde</span>
+              <span class="price-amount">$XX.XXX</span>
+              <span class="price-note">COP</span>
+            </div>
+            <ul class="plan-features" aria-label="Características del plan Básico bodas">
+              <li><i data-lucide="check"></i> Diseño personalizado</li>
+              <li><i data-lucide="check"></i> Datos del evento completos</li>
+              <li><i data-lucide="check"></i> Link compartible</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
+              <li class="disabled"><i data-lucide="x"></i> Historia de amor</li>
+              <li class="disabled"><i data-lucide="x"></i> Galería de fotos</li>
+              <li class="disabled"><i data-lucide="x"></i> Música de fondo</li>
+            </ul>
+            <a href="#contacto" class="btn-plan btn-plan--basic">Solicitar</a>
+          </div>
+
+          <!-- Estándar -->
+          <div class="plan-card plan-card--gold plan-card--featured reveal-up">
+            <div class="plan-badge badge--featured">Más elegido <i data-lucide="star"></i></div>
+            <div class="plan-price">
+              <span class="price-label">Desde</span>
+              <span class="price-amount">$XX.XXX</span>
+              <span class="price-note">COP</span>
+            </div>
+            <ul class="plan-features" aria-label="Características del plan Estándar bodas">
+              <li><i data-lucide="check"></i> Diseño personalizado premium</li>
+              <li><i data-lucide="check"></i> Datos del evento completos</li>
+              <li><i data-lucide="check"></i> Link compartible</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
+              <li><i data-lucide="check"></i> Historia de amor</li>
+              <li><i data-lucide="check"></i> Galería de fotos (hasta 10)</li>
+              <li class="disabled"><i data-lucide="x"></i> Música de fondo</li>
+            </ul>
+            <a href="#contacto" class="btn-plan btn-plan--featured">Solicitar</a>
+          </div>
+
+          <!-- Premium -->
+          <div class="plan-card plan-card--gold reveal-right">
+            <div class="plan-badge badge--premium">Premium <i data-lucide="crown"></i></div>
+            <div class="plan-price">
+              <span class="price-label">Desde</span>
+              <span class="price-amount">$XX.XXX</span>
+              <span class="price-note">COP</span>
+            </div>
+            <ul class="plan-features" aria-label="Características del plan Premium bodas">
+              <li><i data-lucide="check"></i> Diseño exclusivo a medida</li>
+              <li><i data-lucide="check"></i> Datos del evento completos</li>
+              <li><i data-lucide="check"></i> Link compartible</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva premium</li>
+              <li><i data-lucide="check"></i> Historia de amor completa</li>
+              <li><i data-lucide="check"></i> Galería ilimitada de fotos</li>
+              <li><i data-lucide="check"></i> Música de fondo personalizada</li>
+            </ul>
+            <a href="#contacto" class="btn-plan btn-plan--premium">Solicitar</a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       PROCESS SECTION
+  ══════════════════════════════════════════════ -->
+  <section id="proceso" class="process-section" aria-labelledby="proceso-heading">
+    <div class="container">
+
+      <div class="section-header reveal-up">
+        <p class="section-tag">Nuestro proceso</p>
+        <h2 id="proceso-heading" class="section-title" style="color: var(--c-white);">
+          ¿Cómo <span class="text-script" style="color: var(--c-blush);">funciona</span>?
+        </h2>
+        <p class="section-desc" style="color: rgba(255,255,255,0.5);">
+          Desde que nos contactás hasta que compartís tu invitación, acompañamos cada paso.
+        </p>
+      </div>
+
+      <div class="process-steps" role="list">
+
+        <div class="process-step reveal-up" role="listitem">
+          <div class="step-number" aria-hidden="true">01</div>
+          <div class="step-icon" aria-hidden="true"><i data-lucide="message-circle"></i></div>
+          <h4>Nos contactás</h4>
+          <p>Nos contás todos los detalles del evento: fecha, lugar, estilo y tus preferencias.</p>
+        </div>
+
+        <div class="process-connector" aria-hidden="true"></div>
+
+        <div class="process-step reveal-up delay-1" role="listitem">
+          <div class="step-number" aria-hidden="true">02</div>
+          <div class="step-icon" aria-hidden="true"><i data-lucide="palette"></i></div>
+          <h4>Diseñamos</h4>
+          <p>Creamos un diseño único para tu evento con todos los detalles que nos compartiste.</p>
+        </div>
+
+        <div class="process-connector" aria-hidden="true"></div>
+
+        <div class="process-step reveal-up delay-2" role="listitem">
+          <div class="step-number" aria-hidden="true">03</div>
+          <div class="step-icon" aria-hidden="true"><i data-lucide="pencil"></i></div>
+          <h4>Revisás y ajustamos</h4>
+          <p>Te mostramos el diseño y ajustamos lo que necesités hasta que quede perfecto.</p>
+        </div>
+
+        <div class="process-connector" aria-hidden="true"></div>
+
+        <div class="process-step reveal-up delay-3" role="listitem">
+          <div class="step-number" aria-hidden="true">04</div>
+          <div class="step-icon" aria-hidden="true"><i data-lucide="send"></i></div>
+          <h4>A compartir</h4>
+          <p>Te entregamos el link de tu invitación listo para compartir con todos tus invitados.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       CTA / CONTACT
+  ══════════════════════════════════════════════ -->
+  <section id="contacto" class="cta-section" aria-labelledby="cta-heading">
+    <div class="cta-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="cta-inner reveal-up">
+        <p class="section-tag tag--light">Comenzamos</p>
+        <h2 id="cta-heading" class="cta-title">
+          Creemos juntos tu<br>
+          <span class="text-script" style="color: var(--c-blush);">invitación perfecta</span>
+        </h2>
+        <p class="cta-desc">
+          Escribinos y en menos de 24 horas te enviamos una propuesta personalizada sin compromiso.
+        </p>
+        <div class="cta-actions">
+          <a href="https://wa.me/573128622945"
+             class="btn btn-whatsapp"
+             target="_blank"
+             rel="noopener noreferrer">
+            <i data-lucide="message-circle"></i> Escribinos por WhatsApp
+          </a>
+          <a href="mailto:contacto@goldenpanda.com" class="btn btn-email">
+            <i data-lucide="mail"></i> Enviar un correo
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" aria-label="Golden Panda — Inicio">
+            <span class="logo-script">Golden</span>
+            <span class="logo-text">Panda</span>
+          </a>
+          <p>Invitaciones virtuales únicas para tus momentos más especiales. Diseño, amor y magia en cada pixel.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Links del footer">
+          <h5>Servicios</h5>
+          <a href="#quince">Quinceañeras</a>
+          <a href="#bodas">Bodas</a>
+          <a href="#proceso">¿Cómo funciona?</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="footer-social">
+          <h5>Seguinos</h5>
+          <a href="#" aria-label="Instagram de Golden Panda">Instagram</a>
+          <a href="#" aria-label="TikTok de Golden Panda">TikTok</a>
+          <a href="https://wa.me/573128622945" aria-label="WhatsApp de Golden Panda" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Golden Panda — Invitaciones Virtuales. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <!-- App scripts -->
+  <script src="js/nav.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

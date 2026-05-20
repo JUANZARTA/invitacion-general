@@ -924,6 +924,87 @@
 }
 
 /* ══════════════════════════════════════════════════════════
+   OTHER EVENTS SECTION
+   ══════════════════════════════════════════════════════════ */
+
+.other-events-section {
+  padding-block: var(--pad-y);
+  background: var(--c-primary-bg);
+}
+
+.other-events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s-6);
+}
+
+@media (max-width: 900px) { .other-events-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .other-events-grid { grid-template-columns: 1fr; } }
+
+.other-event-card {
+  background: var(--c-white);
+  border: 1px solid var(--c-cream-dk);
+  border-radius: var(--r-xl);
+  padding: var(--s-8) var(--s-6);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-3);
+  box-shadow: var(--sh-sm);
+  transition: transform var(--t-slow), box-shadow var(--t-slow), border-color var(--t-slow);
+}
+.other-event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--sh-md);
+  border-color: var(--c-primary-muted);
+}
+
+.other-event-icon {
+  width: 52px; height: 52px;
+  border-radius: var(--r-lg);
+  background: var(--c-primary-bg);
+  border: 1px solid var(--c-primary-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--s-2);
+}
+.other-event-icon .lucide {
+  width: 1.4rem;
+  height: 1.4rem;
+  stroke: var(--c-primary);
+}
+
+.other-event-card h3 {
+  font-family: var(--f-heading);
+  font-size: 1.25rem;
+  color: var(--c-text);
+  line-height: 1.2;
+}
+
+.other-event-card p {
+  font-size: 0.875rem;
+  color: var(--c-text-mid);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.btn-other-event {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-family: var(--f-body);
+  color: var(--c-primary);
+  letter-spacing: 0.04em;
+  margin-top: var(--s-2);
+  transition: gap var(--t-base), color var(--t-base);
+}
+.btn-other-event .lucide { width: 0.85rem; height: 0.85rem; }
+.btn-other-event:hover { gap: 0.6rem; color: var(--c-primary-dk); }
+
+/* ══════════════════════════════════════════════════════════
    PROCESS SECTION
    ══════════════════════════════════════════════════════════ */
 .process-section {

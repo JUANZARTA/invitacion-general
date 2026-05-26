@@ -143,6 +143,64 @@
   });
 })();
 
+/* ── Modal system ─────────────────────────────────────────── */
+(function initModals() {
+  function openModal(id) {
+    const m = document.getElementById(id);
+    if (m) { m.showModal(); document.body.style.overflow = 'hidden'; }
+  }
+  function closeModal(m) {
+    m.close(); document.body.style.overflow = '';
+  }
+
+  document.addEventListener('click', function(e) {
+    // Open via data-open-modal attribute
+    const opener = e.target.closest('[data-open-modal]');
+    if (opener) { openModal(opener.dataset.openModal); return; }
+    // Open via nav-link-modal buttons
+    const navBtn = e.target.closest('[data-modal]');
+    if (navBtn && navBtn.classList.contains('nav-link-modal')) { openModal(navBtn.dataset.modal); return; }
+    // Close button
+    if (e.target.closest('.modal-close')) { closeModal(e.target.closest('.service-modal')); return; }
+    // Click on backdrop (outside modal-inner)
+    if (e.target.matches('.service-modal')) { closeModal(e.target); }
+  });
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      const open = document.querySelector('.service-modal[open]');
+      if (open) { closeModal(open); }
+    }
+  });
+})();
+
+/* ── Gender toggle (Bautizo) ──────────────────────────────── */
+(function initGenderToggle() {
+  const modal = document.getElementById('modal-bautizo');
+  if (!modal) return;
+
+  modal.querySelectorAll('.gender-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const gender = btn.dataset.gender;
+      modal.dataset.gender = gender;
+      modal.querySelectorAll('.gender-btn').forEach(b => {
+        const active = b === btn;
+        b.classList.toggle('gender-btn--active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    });
+  });
+
+  modal.addEventListener('close', () => {
+    modal.dataset.gender = 'nino';
+    modal.querySelectorAll('.gender-btn').forEach(b => {
+      const isNino = b.dataset.gender === 'nino';
+      b.classList.toggle('gender-btn--active', isNino);
+      b.setAttribute('aria-pressed', isNino ? 'true' : 'false');
+    });
+  });
+})();
+
 /* ── Lucide icons init ────────────────────────────────────── */
 if (typeof lucide !== 'undefined') lucide.createIcons();
 

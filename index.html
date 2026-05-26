@@ -32,8 +32,8 @@
       </a>
 
       <ul class="nav-links" id="navLinks" role="list">
-        <li><a href="#quince">Quinceañeras</a></li>
-        <li><a href="#bodas">Bodas</a></li>
+        <li><button class="nav-link-modal" data-modal="modal-quince">Quinceañeras</button></li>
+        <li><button class="nav-link-modal" data-modal="modal-bodas">Bodas</button></li>
         <li><a href="#proceso">¿Cómo funciona?</a></li>
         <li><a href="#contacto" class="btn-nav">Contactanos</a></li>
       </ul>
@@ -62,7 +62,7 @@
       <p class="hero-tag reveal-fade">Invitaciones Virtuales Premium</p>
 
       <h1 class="hero-title reveal-up">
-        Cada historia merece
+        <span class="hero-heading-line">Cada historia merece</span>
         <span class="hero-script">una invitación única</span>
       </h1>
 
@@ -72,17 +72,17 @@
       </p>
 
       <div class="hero-actions reveal-up delay-2">
-        <a href="#quince" class="btn btn-primary">
+        <button class="btn btn-primary nav-link-modal" data-modal="modal-quince">
           <i data-lucide="sparkles"></i> Ver Quinceañeras
-        </a>
-        <a href="#bodas" class="btn btn-secondary">
+        </button>
+        <button class="btn btn-secondary nav-link-modal" data-modal="modal-bodas">
           <i data-lucide="gem"></i> Ver Bodas
-        </a>
+        </button>
       </div>
     </div>
 
     <div class="hero-scroll-hint" aria-hidden="true">
-      <span>Descubrí más</span>
+      <span>Descubre más</span>
       <div class="scroll-arrow"></div>
     </div>
   </section>
@@ -117,8 +117,8 @@
             <span class="stat-label">Clientes satisfechos</span>
           </div>
           <div class="stat-item">
-            <span class="stat-number">2</span>
-            <span class="stat-label">Especialidades únicas</span>
+            <span class="stat-number">7</span>
+            <span class="stat-label">Servicios disponibles</span>
           </div>
         </div>
 
@@ -133,366 +133,108 @@
     <div class="container">
       <div class="services-grid">
 
-        <a href="#quince" class="service-card service-card--quince reveal-left">
+        <!-- Quinceañeras -->
+        <article class="service-card service-card--quince reveal-up" data-open-modal="modal-quince">
           <div class="service-card-bg" aria-hidden="true">
             <img src="img/15.jpeg" alt="" loading="lazy">
           </div>
           <div class="service-card-content">
-            <div class="service-icon" aria-hidden="true">
-              <i data-lucide="sparkles"></i>
-            </div>
+            <div class="service-icon" aria-hidden="true"><i data-lucide="sparkles"></i></div>
             <h3>Quinceañeras</h3>
             <p>Invitaciones mágicas que celebran el inicio de una nueva etapa con colores vibrantes y animaciones especiales.</p>
-            <span class="service-cta">Ver detalles <i data-lucide="arrow-right"></i></span>
+            <div class="card-actions"><button class="service-cta">Ver planes <i data-lucide="arrow-right"></i></button>
+          <a href="https://juanzarta.github.io/invitacion-15-general/" target="_blank" rel="noopener noreferrer" class="service-example-link" onclick="event.stopPropagation()"><i data-lucide="external-link"></i> Ver invitación</a></div>
           </div>
-        </a>
+        </article>
 
-        <a href="#bodas" class="service-card service-card--bodas reveal-right">
+        <!-- Bodas -->
+        <article class="service-card service-card--bodas reveal-up delay-1" data-open-modal="modal-bodas">
           <div class="service-card-bg" aria-hidden="true">
             <img src="img/boda.png" alt="" loading="lazy">
           </div>
           <div class="service-card-content">
-            <div class="service-icon" aria-hidden="true">
-              <i data-lucide="gem"></i>
-            </div>
+            <div class="service-icon" aria-hidden="true"><i data-lucide="gem"></i></div>
             <h3>Bodas</h3>
             <p>Elegancia y sofisticación para el día más importante. Diseños atemporales que enamoran desde el primer vistazo.</p>
-            <span class="service-cta">Ver detalles <i data-lucide="arrow-right"></i></span>
+            <div class="card-actions"><button class="service-cta">Ver planes <i data-lucide="arrow-right"></i></button>
+          <a href="https://juanzarta.github.io/invitacion-boda-general/" target="_blank" rel="noopener noreferrer" class="service-example-link" onclick="event.stopPropagation()"><i data-lucide="external-link"></i> Ver invitación</a></div>
           </div>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════════════════════
-       QUINCEAÑERAS SECTION
-  ══════════════════════════════════════════════ -->
-  <section id="quince" class="event-section event-section--quince" aria-labelledby="quince-heading">
-    <div class="section-decoration" aria-hidden="true">
-      <div class="deco-circle deco-circle--1"></div>
-      <div class="deco-circle deco-circle--2"></div>
-    </div>
-
-    <div class="container">
-
-      <!-- Header -->
-      <div class="section-header reveal-up">
-        <p class="section-tag tag--quince">Para ellas</p>
-        <h2 id="quince-heading" class="section-title">
-          Invitaciones de <span class="text-script">Quinceañeras</span>
-        </h2>
-        <p class="section-desc">
-          Diseños mágicos que celebran el inicio de una nueva etapa. Cada invitación
-          cuenta la historia única de la quinceañera con animaciones, música y
-          detalles que emocionan a cada invitado.
-        </p>
-      </div>
-
-      <!-- Features -->
-      <div class="features-grid" role="list" aria-label="Características incluidas">
-        <div class="feature-item reveal-up" role="listitem">
-          <div class="feature-icon" aria-hidden="true"><i data-lucide="wand-2"></i></div>
-          <h4>Animaciones personalizadas</h4>
-          <p>Efectos visuales diseñados especialmente para cada historia</p>
-        </div>
-        <div class="feature-item reveal-up delay-1" role="listitem">
-          <div class="feature-icon" aria-hidden="true"><i data-lucide="music"></i></div>
-          <h4>Música de fondo</h4>
-          <p>La canción favorita de la quinceañera como fondo musical</p>
-        </div>
-        <div class="feature-item reveal-up delay-2" role="listitem">
-          <div class="feature-icon" aria-hidden="true"><i data-lucide="camera"></i></div>
-          <h4>Galería de fotos</h4>
-          <p>Sus momentos más especiales integrados en la invitación</p>
-        </div>
-        <div class="feature-item reveal-up delay-3" role="listitem">
-          <div class="feature-icon" aria-hidden="true"><i data-lucide="map-pin"></i></div>
-          <h4>Mapa interactivo</h4>
-          <p>Ubicación integrada para que ningún invitado se pierda</p>
-        </div>
-      </div>
-
-      <!-- Example -->
-      <div class="examples-block reveal-up">
-        <h3>Mirá nuestro ejemplo en vivo</h3>
-        <p>Explorá una invitación real que hemos creado y conocé la calidad de nuestro trabajo.</p>
-        <a href="https://juanzarta.github.io/invitacion-15-general/"
-           class="btn-example-cta"
-           target="_blank"
-           rel="noopener noreferrer">
-          <i data-lucide="external-link"></i>
-          <div>
-            <strong>Ver invitación de ejemplo</strong>
-            <span>Quinceañeras — Abre en una nueva pestaña</span>
-          </div>
-          <i data-lucide="arrow-right" class="cta-arrow"></i>
-        </a>
-      </div>
-
-      <!-- Plans -->
-      <div class="plans-block">
-        <h3 class="plans-title reveal-up">Nuestros <span class="text-script">Planes</span></h3>
-        <p class="plans-subtitle reveal-up delay-1">Elegí el paquete que mejor se adapte a tu celebración</p>
-
-        <div class="plans-grid">
-
-          <!-- Básico -->
-          <div class="plan-card reveal-left">
-            <h3 class="plan-name">Básico</h3>
-            <div class="plan-price">
-              <span class="price-amount">$149.000</span>
-              <span class="price-note">COP</span>
-            </div>
-            <ul class="plan-features" aria-label="Características del plan Básico">
-              <li><i data-lucide="check"></i> Portada con nombre, fecha y cuenta regresiva</li>
-              <li><i data-lucide="check"></i> Mensaje personal de la quinceañera</li>
-              <li><i data-lucide="check"></i> Galería de fotos</li>
-              <li><i data-lucide="check"></i> Programa de la noche con horarios</li>
-              <li><i data-lucide="check"></i> Sección de padrinos</li>
-              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
-              <li><i data-lucide="check"></i> Entrega en 1–2 días</li>
-            </ul>
-            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20B%C3%A1sico%20para%20Quincea%C3%B1eras.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--basic" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
-          </div>
-
-          <!-- Estándar -->
-          <div class="plan-card plan-card--featured reveal-up">
-            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
-            <h3 class="plan-name">Plata</h3>
-            <div class="plan-price">
-              <span class="price-amount">$179.000</span>
-              <span class="price-note">COP</span>
-            </div>
-            <ul class="plan-features" aria-label="Características del plan Plata">
-              <li><i data-lucide="check"></i> Todo lo del plan Básico</li>
-              <li><i data-lucide="check"></i> Diseño personalizado con tus colores y estilo</li>
-              <li><i data-lucide="check"></i> Música de fondo</li>
-              <li><i data-lucide="check"></i> Código QR para que los invitados suban sus fotos</li>
-              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
-              <li><i data-lucide="check"></i> Los invitados sugieren canciones para el DJ</li>
-              <li><i data-lucide="check"></i> Sección de lluvia de sobres</li>
-              <li><i data-lucide="check"></i> Animaciones decorativas de pétalos</li>
-              <li><i data-lucide="check"></i> Entrega en 1–3 días</li>
-            </ul>
-            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Plata%20para%20Quincea%C3%B1eras.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--featured" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
-          </div>
-
-          <!-- Premium -->
-          <div class="plan-card reveal-right">
-            <h3 class="plan-name">Diamante</h3>
-            <div class="plan-price">
-              <span class="price-amount">$229.000</span>
-              <span class="price-note">COP</span>
-            </div>
-            <ul class="plan-features" aria-label="Características del plan Diamante">
-              <li><i data-lucide="check"></i> Todo lo del plan Plata</li>
-              <li><i data-lucide="check"></i> Ubicación del evento integrada en el mapa</li>
-              <li><i data-lucide="check"></i> Guía de vestimenta con los colores reservados de la quinceañera</li>
-              <li><i data-lucide="check"></i> Arte digital para compartir por WhatsApp</li>
-              <li><i data-lucide="check"></i> Soporte técnico incluido hasta el día del evento</li>
-              <li><i data-lucide="check"></i> Entrega en 2–4 días</li>
-            </ul>
-            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Diamante%20para%20Quincea%C3%B1eras.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--premium" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
-          </div>
-
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════════════════════
-       BODAS SECTION
-  ══════════════════════════════════════════════ -->
-  <section id="bodas" class="event-section event-section--bodas" aria-labelledby="bodas-heading">
-    <div class="section-decoration" aria-hidden="true">
-      <div class="deco-ring deco-ring--1"></div>
-      <div class="deco-ring deco-ring--2"></div>
-    </div>
-
-    <div class="container">
-
-      <!-- Header -->
-      <div class="section-header reveal-up">
-        <p class="section-tag tag--bodas">Para ellos</p>
-        <h2 id="bodas-heading" class="section-title">
-          Invitaciones de <span class="text-script-gold">Bodas</span>
-        </h2>
-        <p class="section-desc">
-          Elegancia y amor en cada detalle. Diseñamos la invitación perfecta para que
-          el preludio a su gran día sea tan especial como la celebración misma.
-        </p>
-      </div>
-
-      <!-- Features -->
-      <div class="features-grid" role="list" aria-label="Características incluidas">
-        <div class="feature-item reveal-up" role="listitem">
-          <div class="feature-icon" aria-hidden="true"><i data-lucide="heart"></i></div>
-          <h4>Historia de amor</h4>
-          <p>Un espacio para contar cómo se conocieron y enamoraron</p>
-        </div>
-        <div class="feature-item reveal-up delay-1" role="listitem">
-          <div class="feature-icon" aria-hidden="true"><i data-lucide="timer"></i></div>
-          <h4>Cuenta regresiva</h4>
-          <p>Timer animado con los días que faltan para el gran día</p>
-        </div>
-        <div class="feature-item reveal-up delay-2" role="listitem">
-          <div class="feature-icon" aria-hidden="true"><i data-lucide="palette"></i></div>
-          <h4>Diseño atemporal</h4>
-          <p>Estilos clásicos y modernos que nunca pasan de moda</p>
-        </div>
-        <div class="feature-item reveal-up delay-3" role="listitem">
-          <div class="feature-icon" aria-hidden="true"><i data-lucide="share-2"></i></div>
-          <h4>Fácil de compartir</h4>
-          <p>Un link único para compartir por WhatsApp, redes y correo</p>
-        </div>
-      </div>
-
-      <!-- Example -->
-      <div class="examples-block reveal-up">
-        <h3>Mirá nuestro ejemplo en vivo</h3>
-        <p>Invitaciones reales diseñadas con elegancia para el día más especial.</p>
-        <a href="https://juanzarta.github.io/invitacion-boda-general/"
-           class="btn-example-cta btn-example-cta--gold"
-           target="_blank"
-           rel="noopener noreferrer">
-          <i data-lucide="external-link"></i>
-          <div>
-            <strong>Ver invitación de ejemplo</strong>
-            <span>Bodas — Abre en una nueva pestaña</span>
-          </div>
-          <i data-lucide="arrow-right" class="cta-arrow"></i>
-        </a>
-      </div>
-
-      <!-- Plans -->
-      <div class="plans-block">
-        <h3 class="plans-title reveal-up">Nuestros <span class="text-script-gold">Planes</span></h3>
-        <p class="plans-subtitle reveal-up delay-1">El inicio de su historia merece el mejor diseño</p>
-
-        <div class="plans-grid">
-
-          <!-- Básico -->
-          <div class="plan-card plan-card--gold reveal-left">
-            <h3 class="plan-name">Básico</h3>
-            <div class="plan-price">
-              <span class="price-amount">$159.000</span>
-              <span class="price-note">COP</span>
-            </div>
-            <ul class="plan-features" aria-label="Características del plan Básico bodas">
-              <li><i data-lucide="check"></i> Portada con nombres, fecha y cuenta regresiva</li>
-              <li><i data-lucide="check"></i> Mensaje personal de los novios</li>
-              <li><i data-lucide="check"></i> Galería de fotos</li>
-              <li><i data-lucide="check"></i> Programa del evento con horarios</li>
-              <li><i data-lucide="check"></i> Cortejo nupcial (padrinos, damas y chambelanes)</li>
-              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
-              <li><i data-lucide="check"></i> Entrega en 1–2 días</li>
-            </ul>
-            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20B%C3%A1sico%20para%20Bodas.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--basic" target="_blank" rel="noopener noreferrer">Consultar plan</a>
-          </div>
-
-          <!-- Plata -->
-          <div class="plan-card plan-card--gold plan-card--featured reveal-up">
-            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
-            <h3 class="plan-name">Plata</h3>
-            <div class="plan-price">
-              <span class="price-amount">$189.000</span>
-              <span class="price-note">COP</span>
-            </div>
-            <ul class="plan-features" aria-label="Características del plan Plata bodas">
-              <li><i data-lucide="check"></i> Todo lo del plan Básico</li>
-              <li><i data-lucide="check"></i> Diseño personalizado con tus colores y estilo</li>
-              <li><i data-lucide="check"></i> Música de fondo</li>
-              <li><i data-lucide="check"></i> Código QR para que los invitados suban sus fotos</li>
-              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
-              <li><i data-lucide="check"></i> Los invitados sugieren canciones para el DJ</li>
-              <li><i data-lucide="check"></i> Sección de lluvia de sobres</li>
-              <li><i data-lucide="check"></i> Animaciones decorativas en toda la invitación</li>
-              <li><i data-lucide="check"></i> Entrega en 1–3 días</li>
-            </ul>
-            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Plata%20para%20Bodas.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--featured" target="_blank" rel="noopener noreferrer">Consultar plan</a>
-          </div>
-
-          <!-- Diamante -->
-          <div class="plan-card plan-card--gold reveal-right">
-            <h3 class="plan-name">Diamante</h3>
-            <div class="plan-price">
-              <span class="price-amount">$239.000</span>
-              <span class="price-note">COP</span>
-            </div>
-            <ul class="plan-features" aria-label="Características del plan Diamante bodas">
-              <li><i data-lucide="check"></i> Todo lo del plan Plata</li>
-              <li><i data-lucide="check"></i> Ubicación del evento integrada en el mapa</li>
-              <li><i data-lucide="check"></i> Sugerencias de vestimenta para los invitados</li>
-              <li><i data-lucide="check"></i> Historia de amor de los novios</li>
-              <li><i data-lucide="check"></i> Arte digital para compartir por WhatsApp</li>
-              <li><i data-lucide="check"></i> Soporte técnico incluido hasta el día del evento</li>
-              <li><i data-lucide="check"></i> Entrega en 2–4 días</li>
-            </ul>
-            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Diamante%20para%20Bodas.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--premium" target="_blank" rel="noopener noreferrer">Consultar plan</a>
-          </div>
-
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════════════════════
-       OTHER EVENTS
-  ══════════════════════════════════════════════ -->
-  <section class="other-events-section" aria-labelledby="otros-heading">
-    <div class="container">
-
-      <div class="section-header reveal-up">
-        <p class="section-tag">Y mucho más</p>
-        <h2 id="otros-heading" class="section-title">
-          También diseñamos <span class="text-script">para vos</span>
-        </h2>
-        <p class="section-desc">Cada momento especial merece su invitación. Consultanos por cualquier evento y lo hacemos realidad.</p>
-      </div>
-
-      <div class="other-events-grid">
-
-        <article class="other-event-card reveal-up">
-          <div class="other-event-icon"><i data-lucide="cake"></i></div>
-          <h3>Cumpleaños</h3>
-          <p>Para niños y adultos. Con cuenta regresiva, galería y todos los datos del festejo.</p>
-          <a href="#contacto" class="btn-other-event">Consultar <i data-lucide="arrow-right"></i></a>
         </article>
 
-        <article class="other-event-card reveal-up delay-1">
-          <div class="other-event-icon"><i data-lucide="baby"></i></div>
-          <h3>Bautizos &amp; Baby Shower</h3>
-          <p>Celebrá la llegada de una nueva vida con una invitación tierna y memorable.</p>
-          <a href="#contacto" class="btn-other-event">Consultar <i data-lucide="arrow-right"></i></a>
+        <!-- Cumpleaños -->
+        <article class="service-card service-card--cumple reveal-up delay-2" data-open-modal="modal-cumple">
+          <div class="service-card-bg" aria-hidden="true">
+            <img src="img/cumple.png" alt="" loading="lazy">
+          </div>
+          <div class="service-card-content">
+            <div class="service-icon" aria-hidden="true"><i data-lucide="cake"></i></div>
+            <h3>Cumpleaños</h3>
+            <p>Para niños y adultos. Con cuenta regresiva, galería de fotos y todos los datos de tu festejo.</p>
+            <div class="card-actions"><button class="service-cta">Ver planes <i data-lucide="arrow-right"></i></button>
+          <a href="https://juanzarta.github.io/invitacion-cumple-general/" target="_blank" rel="noopener noreferrer" class="service-example-link" onclick="event.stopPropagation()"><i data-lucide="external-link"></i> Ver invitación</a></div>
+          </div>
         </article>
 
-        <article class="other-event-card reveal-up delay-2">
-          <div class="other-event-icon"><i data-lucide="sparkles"></i></div>
-          <h3>Primera Comunión &amp; Confirmación</h3>
-          <p>Invitaciones elegantes para celebrar momentos de fe con toda la familia.</p>
-          <a href="#contacto" class="btn-other-event">Consultar <i data-lucide="arrow-right"></i></a>
+        <!-- Bautizos -->
+        <article class="service-card service-card--bautizo reveal-up" data-open-modal="modal-bautizo">
+          <div class="service-card-bg" aria-hidden="true">
+            <img src="img/bautizo.png" alt="" loading="lazy">
+          </div>
+          <div class="service-card-content">
+            <div class="service-icon" aria-hidden="true"><i data-lucide="baby"></i></div>
+            <h3>Bautizos &amp; Baby Shower</h3>
+            <p>Celebra la llegada de una nueva vida con una invitación tierna y memorable.</p>
+            <div class="card-actions"><button class="service-cta">Ver planes <i data-lucide="arrow-right"></i></button>
+          <a href="https://juanzarta.github.io/invitacion-bautizo-general/" target="_blank" rel="noopener noreferrer" class="service-example-link" onclick="event.stopPropagation()"><i data-lucide="external-link"></i> Ver invitación</a></div>
+          </div>
         </article>
 
-        <article class="other-event-card reveal-up delay-3">
-          <div class="other-event-icon"><i data-lucide="graduation-cap"></i></div>
-          <h3>Grados Universitarios</h3>
-          <p>Compartí tu logro con una invitación que refleje el esfuerzo de años de carrera.</p>
-          <a href="#contacto" class="btn-other-event">Consultar <i data-lucide="arrow-right"></i></a>
+        <!-- Primera Comunión -->
+        <article class="service-card service-card--comunion reveal-up delay-1" data-open-modal="modal-comunion">
+          <div class="service-card-bg" aria-hidden="true">
+            <img src="img/comunion.png" alt="" loading="lazy">
+          </div>
+          <div class="service-card-content">
+            <div class="service-icon" aria-hidden="true"><i data-lucide="sparkles"></i></div>
+            <h3>Primera Comunión</h3>
+            <p>Invitaciones elegantes para celebrar momentos de fe y espiritualidad con toda la familia.</p>
+            <div class="card-actions"><button class="service-cta">Ver planes <i data-lucide="arrow-right"></i></button>
+          <a href="https://juanzarta.github.io/invitacion-comunion-general/" target="_blank" rel="noopener noreferrer" class="service-example-link" onclick="event.stopPropagation()"><i data-lucide="external-link"></i> Ver invitación</a></div>
+          </div>
         </article>
 
-        <article class="other-event-card reveal-up delay-4">
-          <div class="other-event-icon"><i data-lucide="briefcase"></i></div>
-          <h3>Eventos Corporativos</h3>
-          <p>Lanzamientos, cenas y eventos empresariales con diseño profesional y elegante.</p>
-          <a href="#contacto" class="btn-other-event">Consultar <i data-lucide="arrow-right"></i></a>
+        <!-- Grados -->
+        <article class="service-card service-card--grado reveal-up delay-2" data-open-modal="modal-grado">
+          <div class="service-card-bg" aria-hidden="true">
+            <img src="img/grado.png" alt="" loading="lazy">
+          </div>
+          <div class="service-card-content">
+            <div class="service-icon" aria-hidden="true"><i data-lucide="graduation-cap"></i></div>
+            <h3>Grados Universitarios</h3>
+            <p>Compartí tu logro con una invitación que refleje el esfuerzo de años de carrera.</p>
+            <div class="card-actions"><button class="service-cta">Ver planes <i data-lucide="arrow-right"></i></button>
+          <a href="https://juanzarta.github.io/invitacion-grado-general/" target="_blank" rel="noopener noreferrer" class="service-example-link" onclick="event.stopPropagation()"><i data-lucide="external-link"></i> Ver invitación</a></div>
+          </div>
+        </article>
+
+        <!-- Corporativo -->
+        <article class="service-card service-card--corporativo reveal-up delay-3" data-open-modal="modal-corporativo">
+          <div class="service-card-bg" aria-hidden="true">
+            <img src="img/corporativo.png" alt="" loading="lazy">
+          </div>
+          <div class="service-card-content">
+            <div class="service-icon" aria-hidden="true"><i data-lucide="briefcase"></i></div>
+            <h3>Eventos Corporativos</h3>
+            <p>Lanzamientos, cenas y eventos empresariales con diseño profesional y elegante.</p>
+            <div class="card-actions"><button class="service-cta">Ver planes <i data-lucide="arrow-right"></i></button>
+          <a href="https://juanzarta.github.io/invitacion-corporativa-general/" target="_blank" rel="noopener noreferrer" class="service-example-link" onclick="event.stopPropagation()"><i data-lucide="external-link"></i> Ver invitación</a></div>
+          </div>
         </article>
 
       </div>
     </div>
   </section>
+
 
   <!-- ══════════════════════════════════════════════
        PROCESS SECTION
@@ -506,7 +248,7 @@
           ¿Cómo <span class="text-script">funciona</span>?
         </h2>
         <p class="section-desc">
-          Desde que nos contactás hasta que compartís tu invitación, acompañamos cada paso.
+          Desde que nos contactas hasta que compartes tu invitación, acompañamos cada paso.
         </p>
       </div>
 
@@ -515,8 +257,8 @@
         <div class="process-step reveal-up" role="listitem">
           <div class="step-number" aria-hidden="true">01</div>
           <div class="step-icon" aria-hidden="true"><i data-lucide="message-circle"></i></div>
-          <h4>Nos contactás</h4>
-          <p>Nos contás todos los detalles del evento: fecha, lugar, estilo y tus preferencias.</p>
+          <h4>Nos contactas</h4>
+          <p>Nos cuentas todos los detalles del evento: fecha, lugar, estilo y tus preferencias.</p>
         </div>
 
         <div class="process-connector" aria-hidden="true"></div>
@@ -533,8 +275,8 @@
         <div class="process-step reveal-up delay-2" role="listitem">
           <div class="step-number" aria-hidden="true">03</div>
           <div class="step-icon" aria-hidden="true"><i data-lucide="pencil"></i></div>
-          <h4>Revisás y ajustamos</h4>
-          <p>Te mostramos el diseño y ajustamos lo que necesités hasta que quede perfecto.</p>
+          <h4>Revisas y ajustamos</h4>
+          <p>Te mostramos el diseño y ajustamos lo que necesites hasta que quede perfecto.</p>
         </div>
 
         <div class="process-connector" aria-hidden="true"></div>
@@ -552,7 +294,7 @@
         <i data-lucide="zap"></i>
         <div>
           <strong>Servicio prioritario</strong>
-          <span>Si tenés urgencia, sacamos tu invitación más rápido por un adicional de $59.000 COP.</span>
+          <span>Si tienes urgencia, sacamos tu invitación más rápido por un adicional de $59.000 COP.</span>
         </div>
       </div>
 
@@ -563,7 +305,18 @@
        CTA / CONTACT
   ══════════════════════════════════════════════ -->
   <section id="contacto" class="cta-section" aria-labelledby="cta-heading">
-    <div class="cta-bg" aria-hidden="true"></div>
+    <svg class="cta-strokes" viewBox="0 0 1440 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+      <!-- Esquina superior derecha -->
+      <path class="cta-bs-main"     d="M 1540 -15 C 1380 20 1160 46 920 62"/>
+      <path class="cta-bs-light"    d="M 1540 0   C 1380 35 1160 61 920 77"/>
+      <path class="cta-bs-accent"   d="M 1540 18  C 1360 50 1120 72 860 86"/>
+      <path class="cta-bs-accent-lt"d="M 1540 32  C 1340 62 1080 82 820 94"/>
+      <!-- Esquina inferior izquierda -->
+      <path class="cta-bs-main"     d="M -100 435 C 80 395 300 370 520 357"/>
+      <path class="cta-bs-light"    d="M -100 420 C 80 380 300 355 520 342"/>
+      <path class="cta-bs-accent"   d="M -80  403 C 100 365 320 342 500 330"/>
+      <path class="cta-bs-accent-lt"d="M -80  389 C 100 351 310 330 480 320"/>
+    </svg>
     <div class="container">
       <div class="cta-inner reveal-up">
         <p class="section-tag tag--light">Comenzamos</p>
@@ -599,8 +352,8 @@
         </a>
 
         <nav class="footer-links" aria-label="Links del footer">
-          <a href="#quince">Quinceañeras</a>
-          <a href="#bodas">Bodas</a>
+          <button class="nav-link-modal" data-modal="modal-quince">Quinceañeras</button>
+          <button class="nav-link-modal" data-modal="modal-bodas">Bodas</button>
           <a href="#proceso">¿Cómo funciona?</a>
           <a href="#contacto">Contacto</a>
         </nav>
@@ -612,6 +365,699 @@
       </div>
     </div>
   </footer>
+
+  <!-- ══════════════════════════════════════════════
+       MODALS
+  ══════════════════════════════════════════════ -->
+
+  <!-- MODAL: Quinceañeras -->
+  <dialog class="service-modal" id="modal-quince" aria-modal="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+
+      <div class="modal-header">
+        <div class="modal-icon"><i data-lucide="sparkles"></i></div>
+        <h2 class="modal-title">Quinceañeras</h2>
+        <p class="modal-desc">Diseños mágicos que celebran el inicio de una nueva etapa. Cada invitación cuenta la historia única de la quinceañera con animaciones, música y detalles que emocionan a cada invitado.</p>
+      </div>
+
+      <div class="modal-features">
+        <h3 class="modal-section-title">¿Qué incluye?</h3>
+        <div class="modal-features-grid">
+          <div class="modal-feature">
+            <i data-lucide="wand-2"></i>
+            <div><strong>Animaciones personalizadas</strong><p>Efectos visuales diseñados especialmente para cada historia</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="music"></i>
+            <div><strong>Música de fondo</strong><p>La canción favorita de la quinceañera como fondo musical</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="camera"></i>
+            <div><strong>Galería de fotos</strong><p>Sus momentos más especiales integrados en la invitación</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="map-pin"></i>
+            <div><strong>Mapa interactivo</strong><p>Ubicación integrada para que ningún invitado se pierda</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-plans">
+        <h3 class="modal-section-title">Nuestros <span class="text-script">planes</span></h3>
+        <div class="modal-plans-grid">
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Básico</h4>
+            <div class="plan-price"><span class="price-amount">$149.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Portada con nombre, fecha y cuenta regresiva</li>
+              <li><i data-lucide="check"></i> Mensaje personal de la quinceañera</li>
+              <li><i data-lucide="check"></i> Galería de fotos</li>
+              <li><i data-lucide="check"></i> Programa de la noche con horarios</li>
+              <li><i data-lucide="check"></i> Sección de padrinos</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 1–2 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20B%C3%A1sico%20para%20Quincea%C3%B1eras.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--basic" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card modal-plan-card--featured">
+            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
+            <h4 class="plan-name">Estándar</h4>
+            <div class="plan-price"><span class="price-amount">$179.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del plan Básico</li>
+              <li><i data-lucide="check"></i> Diseño personalizado con tus colores y estilo</li>
+              <li><i data-lucide="check"></i> Música de fondo</li>
+              <li><i data-lucide="check"></i> Código QR para que los invitados suban sus fotos</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
+              <li><i data-lucide="check"></i> Los invitados sugieren canciones para el DJ</li>
+              <li><i data-lucide="check"></i> Lluvia de sobres</li>
+              <li><i data-lucide="check"></i> Animaciones decorativas de pétalos</li>
+              <li><i data-lucide="check"></i> Entrega en 1–3 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Est%C3%A1ndar%20para%20Quincea%C3%B1eras.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--featured" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Premium</h4>
+            <div class="plan-price"><span class="price-amount">$229.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Estándar</li>
+              <li><i data-lucide="check"></i> Ubicación del evento integrada en el mapa</li>
+              <li><i data-lucide="check"></i> Guía de vestimenta con los colores de la quinceañera</li>
+              <li><i data-lucide="check"></i> Arte digital para compartir por WhatsApp</li>
+              <li><i data-lucide="check"></i> Soporte técnico hasta el día del evento</li>
+              <li><i data-lucide="check"></i> Entrega en 2–4 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Premium%20para%20Quincea%C3%B1eras.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--premium" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-example">
+        <a href="https://juanzarta.github.io/invitacion-15-general/" target="_blank" rel="noopener noreferrer" class="btn-example-cta">
+          <i data-lucide="external-link"></i>
+          <div><strong>Ver invitación de ejemplo</strong><span>Quinceañeras — Abre en nueva pestaña</span></div>
+          <i data-lucide="arrow-right" class="cta-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL: Bodas -->
+  <dialog class="service-modal" id="modal-bodas" aria-modal="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+
+      <div class="modal-header">
+        <div class="modal-icon"><i data-lucide="gem"></i></div>
+        <h2 class="modal-title">Bodas</h2>
+        <p class="modal-desc">Elegancia y amor en cada detalle. Diseñamos la invitación perfecta para que el preludio a su gran día sea tan especial como la celebración misma.</p>
+      </div>
+
+      <div class="modal-features">
+        <h3 class="modal-section-title">¿Qué incluye?</h3>
+        <div class="modal-features-grid">
+          <div class="modal-feature">
+            <i data-lucide="heart"></i>
+            <div><strong>Historia de amor</strong><p>Un espacio para contar cómo se conocieron y enamoraron</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="timer"></i>
+            <div><strong>Cuenta regresiva</strong><p>Timer animado con los días que faltan para el gran día</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="palette"></i>
+            <div><strong>Diseño atemporal</strong><p>Estilos clásicos y modernos que nunca pasan de moda</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="share-2"></i>
+            <div><strong>Fácil de compartir</strong><p>Un link único para compartir por WhatsApp, redes y correo</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-plans">
+        <h3 class="modal-section-title">Nuestros <span class="text-script">planes</span></h3>
+        <div class="modal-plans-grid">
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Plata</h4>
+            <div class="plan-price"><span class="price-amount">$159.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Portada con nombres, fecha y cuenta regresiva</li>
+              <li><i data-lucide="check"></i> Mensaje personal de los novios</li>
+              <li><i data-lucide="check"></i> Galería de fotos</li>
+              <li><i data-lucide="check"></i> Programa del evento con horarios</li>
+              <li><i data-lucide="check"></i> Cortejo nupcial</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 1–2 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Plata%20para%20Bodas.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--basic" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card modal-plan-card--featured">
+            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
+            <h4 class="plan-name">Oro</h4>
+            <div class="plan-price"><span class="price-amount">$189.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del plan Plata</li>
+              <li><i data-lucide="check"></i> Diseño personalizado</li>
+              <li><i data-lucide="check"></i> Música de fondo</li>
+              <li><i data-lucide="check"></i> Código QR para fotos</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
+              <li><i data-lucide="check"></i> Sugerencias de canciones para el DJ</li>
+              <li><i data-lucide="check"></i> Lluvia de sobres</li>
+              <li><i data-lucide="check"></i> Animaciones decorativas</li>
+              <li><i data-lucide="check"></i> Entrega en 1–3 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Oro%20para%20Bodas.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--featured" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Diamante</h4>
+            <div class="plan-price"><span class="price-amount">$239.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del plan Oro</li>
+              <li><i data-lucide="check"></i> Ubicación del evento integrada en el mapa</li>
+              <li><i data-lucide="check"></i> Sugerencias de vestimenta para los invitados</li>
+              <li><i data-lucide="check"></i> Historia de amor de los novios</li>
+              <li><i data-lucide="check"></i> Arte digital para compartir por WhatsApp</li>
+              <li><i data-lucide="check"></i> Soporte técnico hasta el día del evento</li>
+              <li><i data-lucide="check"></i> Entrega en 2–4 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Diamante%20para%20Bodas.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--premium" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-example">
+        <a href="https://juanzarta.github.io/invitacion-boda-general/" target="_blank" rel="noopener noreferrer" class="btn-example-cta btn-example-cta--gold">
+          <i data-lucide="external-link"></i>
+          <div><strong>Ver invitación de ejemplo</strong><span>Bodas — Abre en nueva pestaña</span></div>
+          <i data-lucide="arrow-right" class="cta-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL: Cumpleaños -->
+  <dialog class="service-modal" id="modal-cumple" aria-modal="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+
+      <div class="modal-header">
+        <div class="modal-icon"><i data-lucide="cake"></i></div>
+        <h2 class="modal-title">Cumpleaños</h2>
+        <p class="modal-desc">Para niños y adultos. Con cuenta regresiva, galería de fotos y todos los datos de tu festejo en una experiencia digital festiva y única.</p>
+      </div>
+
+      <div class="modal-features">
+        <h3 class="modal-section-title">¿Qué incluye?</h3>
+        <div class="modal-features-grid">
+          <div class="modal-feature">
+            <i data-lucide="palette"></i>
+            <div><strong>Diseño festivo</strong><p>Colores y animaciones adaptadas al estilo del festejado</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="camera"></i>
+            <div><strong>Galería de fotos</strong><p>Los mejores momentos del homenajeado en la invitación</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="timer"></i>
+            <div><strong>Cuenta regresiva</strong><p>Timer animado contando los días para la fiesta</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="music"></i>
+            <div><strong>Música de fondo</strong><p>La canción favorita del festejado sonando en la invitación</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-plans">
+        <h3 class="modal-section-title">Nuestros <span class="text-script">planes</span></h3>
+        <div class="modal-plans-grid">
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Básico</h4>
+            <div class="plan-price"><span class="price-amount">$139.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Portada con nombre, edad y fecha</li>
+              <li><i data-lucide="check"></i> Mensaje del festejado</li>
+              <li><i data-lucide="check"></i> Galería de fotos</li>
+              <li><i data-lucide="check"></i> Programa del festejo</li>
+              <li><i data-lucide="check"></i> Sección de anfitriones</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 1–2 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20B%C3%A1sico%20para%20Cumplea%C3%B1os.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--basic" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card modal-plan-card--featured">
+            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
+            <h4 class="plan-name">Estándar</h4>
+            <div class="plan-price"><span class="price-amount">$169.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Básico</li>
+              <li><i data-lucide="check"></i> Diseño personalizado</li>
+              <li><i data-lucide="check"></i> Música de fondo</li>
+              <li><i data-lucide="check"></i> Código QR para fotos</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
+              <li><i data-lucide="check"></i> Los invitados sugieren canciones</li>
+              <li><i data-lucide="check"></i> Lluvia de sobres</li>
+              <li><i data-lucide="check"></i> Animaciones festivas</li>
+              <li><i data-lucide="check"></i> Entrega en 1–3 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Est%C3%A1ndar%20para%20Cumplea%C3%B1os.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--featured" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Premium</h4>
+            <div class="plan-price"><span class="price-amount">$219.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Estándar</li>
+              <li><i data-lucide="check"></i> Ubicación del evento integrada en el mapa</li>
+              <li><i data-lucide="check"></i> Mini trivia del festejado/a</li>
+              <li><i data-lucide="check"></i> Arte digital para compartir por WhatsApp</li>
+              <li><i data-lucide="check"></i> Soporte técnico hasta el día del evento</li>
+              <li><i data-lucide="check"></i> Entrega en 2–4 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Premium%20para%20Cumplea%C3%B1os.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--premium" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-example">
+        <a href="https://juanzarta.github.io/invitacion-cumple-general/" target="_blank" rel="noopener noreferrer" class="btn-example-cta">
+          <i data-lucide="external-link"></i>
+          <div><strong>Ver invitación de ejemplo</strong><span>Cumpleaños — Abre en nueva pestaña</span></div>
+          <i data-lucide="arrow-right" class="cta-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL: Bautizos & Baby Shower -->
+  <dialog class="service-modal" id="modal-bautizo" aria-modal="true" data-gender="nino">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+
+      <div class="modal-header">
+        <div class="modal-icon"><i data-lucide="baby"></i></div>
+        <h2 class="modal-title">Bautizos &amp; Baby Shower</h2>
+        <p class="modal-desc">Celebra la llegada de una nueva vida con una invitación tierna y memorable que transmite toda la ternura de ese momento especial.</p>
+      </div>
+
+      <div class="gender-toggle" role="group" aria-label="Paleta de la invitación">
+        <button class="gender-btn gender-btn--active" data-gender="nino" aria-pressed="true">
+          <span aria-hidden="true">👦</span> Niño
+        </button>
+        <button class="gender-btn" data-gender="nina" aria-pressed="false">
+          <span aria-hidden="true">👧</span> Niña
+        </button>
+      </div>
+
+      <div class="modal-features">
+        <h3 class="modal-section-title">¿Qué incluye?</h3>
+        <div class="modal-features-grid">
+          <div class="modal-feature">
+            <i data-lucide="heart"></i>
+            <div><strong>Diseño tierno</strong><p>Paleta de colores suaves y elementos decorativos adorables</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="camera"></i>
+            <div><strong>Galería de fotos</strong><p>Los primeros momentos del bebé integrados en la invitación</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="music"></i>
+            <div><strong>Música suave</strong><p>Melodías tiernas de fondo para ambientar la invitación</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="gift"></i>
+            <div><strong>Lluvia de sobres</strong><p>Sección para que los invitados puedan enviar su regalo digital</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-plans">
+        <h3 class="modal-section-title">Nuestros <span class="text-script">planes</span></h3>
+        <div class="modal-plans-grid">
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Básico</h4>
+            <div class="plan-price"><span class="price-amount">$129.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Portada con nombre del bebé y fecha</li>
+              <li><i data-lucide="check"></i> Mensaje de los papás</li>
+              <li><i data-lucide="check"></i> Galería de fotos</li>
+              <li><i data-lucide="check"></i> Programa del evento</li>
+              <li><i data-lucide="check"></i> Sección papás y padrinos</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 1–2 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20B%C3%A1sico%20para%20Bautizo%2FBaby%20Shower.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--basic" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card modal-plan-card--featured">
+            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
+            <h4 class="plan-name">Clásico</h4>
+            <div class="plan-price"><span class="price-amount">$159.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Básico</li>
+              <li><i data-lucide="check"></i> Diseño personalizado con paleta de colores</li>
+              <li><i data-lucide="check"></i> Música de fondo suave</li>
+              <li><i data-lucide="check"></i> Código QR para fotos de invitados</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
+              <li><i data-lucide="check"></i> Lluvia de sobres</li>
+              <li><i data-lucide="check"></i> Animaciones tiernas decorativas</li>
+              <li><i data-lucide="check"></i> Entrega en 1–3 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Cl%C3%A1sico%20para%20Bautizo%2FBaby%20Shower.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--featured" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Premium</h4>
+            <div class="plan-price"><span class="price-amount">$209.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Clásico</li>
+              <li><i data-lucide="check"></i> Ubicación del evento integrada en el mapa</li>
+              <li><i data-lucide="check"></i> Dinámica revelación de sexo (Baby Shower)</li>
+              <li><i data-lucide="check"></i> Arte digital para compartir por WhatsApp</li>
+              <li><i data-lucide="check"></i> Soporte técnico hasta el día del evento</li>
+              <li><i data-lucide="check"></i> Entrega en 2–4 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Premium%20para%20Bautizo%2FBaby%20Shower.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--premium" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-example">
+        <a href="https://juanzarta.github.io/invitacion-bautizo-general/" target="_blank" rel="noopener noreferrer" class="btn-example-cta">
+          <i data-lucide="external-link"></i>
+          <div><strong>Ver invitación de ejemplo</strong><span>Bautizos &amp; Baby Shower — Abre en nueva pestaña</span></div>
+          <i data-lucide="arrow-right" class="cta-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL: Primera Comunión -->
+  <dialog class="service-modal" id="modal-comunion" aria-modal="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+
+      <div class="modal-header">
+        <div class="modal-icon"><i data-lucide="sparkles"></i></div>
+        <h2 class="modal-title">Primera Comunión</h2>
+        <p class="modal-desc">Invitaciones elegantes para celebrar momentos de fe y espiritualidad con toda la familia. Diseños que reflejan la solemnidad y la alegría de este sacramento.</p>
+      </div>
+
+      <div class="modal-features">
+        <h3 class="modal-section-title">¿Qué incluye?</h3>
+        <div class="modal-features-grid">
+          <div class="modal-feature">
+            <i data-lucide="palette"></i>
+            <div><strong>Diseño elegante</strong><p>Paleta de colores sobrios y decoración acorde al sacramento</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="camera"></i>
+            <div><strong>Galería de fotos</strong><p>Los momentos más especiales del niño o niña en la invitación</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="music"></i>
+            <div><strong>Música instrumental</strong><p>Melodías religiosas o clásicas de fondo para la invitación</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="gift"></i>
+            <div><strong>Lluvia de sobres</strong><p>Sección para que los invitados puedan enviar su regalo digital</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-plans">
+        <h3 class="modal-section-title">Nuestros <span class="text-script">planes</span></h3>
+        <div class="modal-plans-grid">
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Básico</h4>
+            <div class="plan-price"><span class="price-amount">$129.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Portada con nombre y fecha del sacramento</li>
+              <li><i data-lucide="check"></i> Mensaje personal o de los padres</li>
+              <li><i data-lucide="check"></i> Galería de fotos</li>
+              <li><i data-lucide="check"></i> Programa de la celebración</li>
+              <li><i data-lucide="check"></i> Sección papás y padrinos</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 1–2 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20B%C3%A1sico%20para%20Primera%20Comuni%C3%B3n.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--basic" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card modal-plan-card--featured">
+            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
+            <h4 class="plan-name">Clásico</h4>
+            <div class="plan-price"><span class="price-amount">$159.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Básico</li>
+              <li><i data-lucide="check"></i> Diseño personalizado</li>
+              <li><i data-lucide="check"></i> Música instrumental o religiosa</li>
+              <li><i data-lucide="check"></i> Código QR para fotos</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
+              <li><i data-lucide="check"></i> Frase dedicada de los padres</li>
+              <li><i data-lucide="check"></i> Lluvia de sobres</li>
+              <li><i data-lucide="check"></i> Animaciones decorativas elegantes</li>
+              <li><i data-lucide="check"></i> Entrega en 1–3 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Cl%C3%A1sico%20para%20Primera%20Comuni%C3%B3n.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--featured" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Premium</h4>
+            <div class="plan-price"><span class="price-amount">$209.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Clásico</li>
+              <li><i data-lucide="check"></i> Ubicación del templo y recepción en el mapa</li>
+              <li><i data-lucide="check"></i> Formulario de mensaje de bendición</li>
+              <li><i data-lucide="check"></i> Arte digital para compartir por WhatsApp</li>
+              <li><i data-lucide="check"></i> Soporte técnico hasta el día del evento</li>
+              <li><i data-lucide="check"></i> Entrega en 2–4 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Premium%20para%20Primera%20Comuni%C3%B3n.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--premium" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-example">
+        <a href="https://juanzarta.github.io/invitacion-comunion-general/" target="_blank" rel="noopener noreferrer" class="btn-example-cta">
+          <i data-lucide="external-link"></i>
+          <div><strong>Ver invitación de ejemplo</strong><span>Primera Comunión — Abre en nueva pestaña</span></div>
+          <i data-lucide="arrow-right" class="cta-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL: Grados Universitarios -->
+  <dialog class="service-modal" id="modal-grado" aria-modal="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+
+      <div class="modal-header">
+        <div class="modal-icon"><i data-lucide="graduation-cap"></i></div>
+        <h2 class="modal-title">Grados Universitarios</h2>
+        <p class="modal-desc">Compartí tu logro con una invitación que refleje el esfuerzo de años de carrera. Un diseño profesional que honra este momento único.</p>
+      </div>
+
+      <div class="modal-features">
+        <h3 class="modal-section-title">¿Qué incluye?</h3>
+        <div class="modal-features-grid">
+          <div class="modal-feature">
+            <i data-lucide="briefcase"></i>
+            <div><strong>Diseño profesional</strong><p>Estética acorde a la carrera y el estilo del graduado</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="book-open"></i>
+            <div><strong>Historia académica</strong><p>Un espacio para contar el camino hasta el título</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="camera"></i>
+            <div><strong>Galería de fotos</strong><p>Fotos académicas y del proceso universitario</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="map-pin"></i>
+            <div><strong>Datos del evento</strong><p>Lugar, fecha y hora de la ceremonia de grado</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-plans">
+        <h3 class="modal-section-title">Nuestros <span class="text-script">planes</span></h3>
+        <div class="modal-plans-grid">
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Básico</h4>
+            <div class="plan-price"><span class="price-amount">$139.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Portada con nombre, carrera y fecha</li>
+              <li><i data-lucide="check"></i> Mensaje personal del graduado</li>
+              <li><i data-lucide="check"></i> Galería de fotos académicas</li>
+              <li><i data-lucide="check"></i> Programa de la ceremonia de grado</li>
+              <li><i data-lucide="check"></i> Sección familia</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 1–2 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20B%C3%A1sico%20para%20Grado%20Universitario.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--basic" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card modal-plan-card--featured">
+            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
+            <h4 class="plan-name">Profesional</h4>
+            <div class="plan-price"><span class="price-amount">$169.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Básico</li>
+              <li><i data-lucide="check"></i> Diseño personalizado según carrera y estilo</li>
+              <li><i data-lucide="check"></i> Música de fondo</li>
+              <li><i data-lucide="check"></i> Código QR para fotos</li>
+              <li><i data-lucide="check"></i> Cuenta regresiva animada</li>
+              <li><i data-lucide="check"></i> Dedicatoria personal del graduado/a</li>
+              <li><i data-lucide="check"></i> Historia del camino al título</li>
+              <li><i data-lucide="check"></i> Lluvia de sobres</li>
+              <li><i data-lucide="check"></i> Canvas animado (confetti dorado)</li>
+              <li><i data-lucide="check"></i> Entrega en 1–3 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Profesional%20para%20Grado%20Universitario.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--featured" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Premium</h4>
+            <div class="plan-price"><span class="price-amount">$219.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Profesional</li>
+              <li><i data-lucide="check"></i> Ubicación de la ceremonia en el mapa</li>
+              <li><i data-lucide="check"></i> Sección logros y achievements del graduado/a</li>
+              <li><i data-lucide="check"></i> Arte digital para compartir por WhatsApp</li>
+              <li><i data-lucide="check"></i> Soporte técnico hasta el día del evento</li>
+              <li><i data-lucide="check"></i> Entrega en 2–4 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Premium%20para%20Grado%20Universitario.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--premium" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-example">
+        <a href="https://juanzarta.github.io/invitacion-grado-general/" target="_blank" rel="noopener noreferrer" class="btn-example-cta">
+          <i data-lucide="external-link"></i>
+          <div><strong>Ver invitación de ejemplo</strong><span>Grados Universitarios — Abre en nueva pestaña</span></div>
+          <i data-lucide="arrow-right" class="cta-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL: Eventos Corporativos -->
+  <dialog class="service-modal" id="modal-corporativo" aria-modal="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Cerrar"><i data-lucide="x"></i></button>
+
+      <div class="modal-header">
+        <div class="modal-icon"><i data-lucide="briefcase"></i></div>
+        <h2 class="modal-title">Eventos Corporativos</h2>
+        <p class="modal-desc">Lanzamientos, cenas y eventos empresariales con diseño profesional y elegante. Invitaciones que proyectan la imagen de tu marca con impacto.</p>
+      </div>
+
+      <div class="modal-features">
+        <h3 class="modal-section-title">¿Qué incluye?</h3>
+        <div class="modal-features-grid">
+          <div class="modal-feature">
+            <i data-lucide="layers"></i>
+            <div><strong>Identidad de marca</strong><p>Diseño alineado a los colores y logotipo de tu empresa</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="briefcase"></i>
+            <div><strong>Diseño profesional</strong><p>Estética corporativa de alto nivel para cada tipo de evento</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="users"></i>
+            <div><strong>Registro de asistentes</strong><p>Código QR y confirmación de asistencia integrados</p></div>
+          </div>
+          <div class="modal-feature">
+            <i data-lucide="shirt"></i>
+            <div><strong>Dress code</strong><p>Guía de vestimenta corporativa para los invitados</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-plans">
+        <h3 class="modal-section-title">Nuestros <span class="text-script">planes</span></h3>
+        <div class="modal-plans-grid">
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Bronce</h4>
+            <div class="plan-price"><span class="price-amount">$199.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Portada corporativa con logo y fecha</li>
+              <li><i data-lucide="check"></i> Descripción del evento</li>
+              <li><i data-lucide="check"></i> Agenda básica del evento</li>
+              <li><i data-lucide="check"></i> Galería de fotos</li>
+              <li><i data-lucide="check"></i> Confirmación de asistencia por WhatsApp</li>
+              <li><i data-lucide="check"></i> Entrega en 2–3 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Bronce%20para%20Eventos%20Corporativos.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--basic" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card modal-plan-card--featured">
+            <div class="plan-badge badge--featured">Más popular <i data-lucide="star"></i></div>
+            <h4 class="plan-name">Platino</h4>
+            <div class="plan-price"><span class="price-amount">$259.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Bronce</li>
+              <li><i data-lucide="check"></i> Diseño personalizado con identidad de marca</li>
+              <li><i data-lucide="check"></i> Agenda detallada con horarios</li>
+              <li><i data-lucide="check"></i> Perfil de speakers / ponentes</li>
+              <li><i data-lucide="check"></i> Mapa embebido del evento</li>
+              <li><i data-lucide="check"></i> Guía de vestimenta corporativa</li>
+              <li><i data-lucide="check"></i> Canvas animado (partículas de red)</li>
+              <li><i data-lucide="check"></i> Pieza gráfica para redes sociales</li>
+              <li><i data-lucide="check"></i> Entrega en 3–5 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Platino%20para%20Eventos%20Corporativos.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--featured" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+          <div class="modal-plan-card">
+            <h4 class="plan-name">Diamante</h4>
+            <div class="plan-price"><span class="price-amount">$329.000</span><span class="price-note">COP</span></div>
+            <ul class="plan-features">
+              <li><i data-lucide="check"></i> Todo lo del Platino</li>
+              <li><i data-lucide="check"></i> QR de acceso al evento</li>
+              <li><i data-lucide="check"></i> Formulario de registro personalizado</li>
+              <li><i data-lucide="check"></i> Sección sponsors / patrocinadores</li>
+              <li><i data-lucide="check"></i> Arte digital para redes sociales</li>
+              <li><i data-lucide="check"></i> Soporte técnico hasta el día del evento</li>
+              <li><i data-lucide="check"></i> Entrega en 4–6 días</li>
+            </ul>
+            <a href="https://wa.me/573128622945?text=Hola!%20Me%20interesa%20el%20plan%20Diamante%20para%20Eventos%20Corporativos.%20%C2%BFMe%20pod%C3%A9s%20dar%20m%C3%A1s%20informaci%C3%B3n%3F" class="btn-plan btn-plan--premium" target="_blank" rel="noopener noreferrer">Quiero este plan</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="modal-example">
+        <a href="https://juanzarta.github.io/invitacion-corporativa-general/" target="_blank" rel="noopener noreferrer" class="btn-example-cta">
+          <i data-lucide="external-link"></i>
+          <div><strong>Ver invitación de ejemplo</strong><span>Eventos Corporativos — Abre en nueva pestaña</span></div>
+          <i data-lucide="arrow-right" class="cta-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </dialog>
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>

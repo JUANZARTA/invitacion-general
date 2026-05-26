@@ -3,49 +3,49 @@
    Variables · Reset · Typography · Utilities
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Dancing+Script:wght@400;600;700&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
 
 /* ── Color Palette ──────────────────────────────────────── */
 :root {
-  /* Primary — Steel Blue */
-  --c-primary:        #4F7FA5;
-  --c-primary-lt:     #7A9DBF;
-  --c-primary-dk:     #2E5F82;
-  --c-primary-bg:     #EAF1F8;
-  --c-primary-muted:  #AECADD;
+  /* Primary — Royal Navy */
+  --c-primary:        #1E3D7A;
+  --c-primary-lt:     #2E5299;
+  --c-primary-dk:     #0D2150;
+  --c-primary-bg:     #E8EEF8;
+  --c-primary-muted:  #8BA5C8;
 
-  /* Silver — Platinum (Bodas accent) */
-  --c-gold:           #AAB9CC;
-  --c-gold-lt:        #C8D4E3;
-  --c-gold-dk:        #6A7E96;
-  --c-gold-bg:        #EDF1F6;
-  --c-gold-muted:     #BEC9D8;
+  /* Gold — Warm Champagne */
+  --c-gold:           #C9A84C;
+  --c-gold-lt:        #E2C97E;
+  --c-gold-dk:        #A07A2A;
+  --c-gold-bg:        #FBF5E6;
+  --c-gold-muted:     #D4BC7A;
 
-  /* Accent — Ice Blue */
-  --c-rose:           #5E91BA;
-  --c-blush:          #A8C4DA;
-  --c-blush-lt:       #DDEAF4;
+  /* Accent */
+  --c-rose:           #1E3D7A;
+  --c-blush:          #C9A84C;
+  --c-blush-lt:       rgba(201, 168, 76, 0.12);
 
-  /* Dark — Near-black blue */
-  --c-dark:           #080C14;
-  --c-dark-mid:       #0D1624;
-  --c-dark-soft:      #182336;
+  /* Dark — Deep Navy */
+  --c-dark:           #050C1A;
+  --c-dark-mid:       #0A1628;
+  --c-dark-soft:      #112040;
 
-  /* Light — Cool whites */
-  --c-cream:          #F4F7FB;
-  --c-cream-mid:      #EAEDF5;
-  --c-cream-dk:       #D6DCE8;
+  /* Light — Warm Ivory */
+  --c-cream:          #FBF7EF;
+  --c-cream-mid:      #F0E8D8;
+  --c-cream-dk:       #D8CAA8;
 
   /* Text */
-  --c-text:           #0F1625;
-  --c-text-mid:       #374568;
-  --c-text-lt:        #607898;
-  --c-text-muted:     #94A6BE;
+  --c-text:           #0A1628;
+  --c-text-mid:       #2A3A5C;
+  --c-text-lt:        #5A728A;
+  --c-text-muted:     #8FA4BE;
   --c-white:          #FFFFFF;
 
   /* ── Typography ────────────────────────────────────── */
   --f-heading: 'Cormorant Garamond', Georgia, serif;
-  --f-script:  'Dancing Script', cursive;
+  --f-script:  'Great Vibes', cursive;
   --f-body:    'Raleway', system-ui, sans-serif;
 
   /* ── Spacing ────────────────────────────────────────── */
@@ -60,12 +60,23 @@
   --r-xl:   24px; --r-2xl:  36px;  --r-full: 9999px;
 
   /* ── Shadows ────────────────────────────────────────── */
-  --sh-sm:   0 2px  8px rgba(8, 20, 50, 0.08);
-  --sh-md:   0 4px 20px rgba(8, 20, 50, 0.13);
-  --sh-lg:   0 8px 40px rgba(8, 20, 50, 0.18);
-  --sh-xl:   0 16px 60px rgba(8, 20, 50, 0.24);
-  --sh-gold: 0 6px 28px rgba(106, 148, 185, 0.32);
-  --sh-rose: 0 6px 28px rgba(79, 127, 165, 0.30);
+  --sh-sm:   0 2px  8px rgba(5, 12, 26, 0.10);
+  --sh-md:   0 4px 20px rgba(5, 12, 26, 0.16);
+  --sh-lg:   0 8px 40px rgba(5, 12, 26, 0.22);
+  --sh-xl:   0 16px 60px rgba(5, 12, 26, 0.28);
+  --sh-gold: 0 6px 28px rgba(201, 168, 76, 0.35);
+  --sh-rose: 0 6px 28px rgba(30, 61, 122, 0.32);
+
+  /* ── RGB refs for rgba() ────────────────────────────── */
+  --gold-rgb:    201, 168, 76;
+  --navy-rgb:    30, 61, 122;
+  --dark-rgb:    5, 12, 26;
+
+  /* Rosa — Bautizo Niña */
+  --c-rosa:      #C4607A;
+  --c-rosa-lt:   #E090A4;
+  --c-rosa-dk:   #A04060;
+  --rosa-rgb:    196, 96, 122;
 
   /* ── Transitions ────────────────────────────────────── */
   --t-fast:   150ms ease;
@@ -105,7 +116,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 /* ── Scrollbar ──────────────────────────────────────────── */
 ::-webkit-scrollbar         { width: 5px; }
 ::-webkit-scrollbar-track   { background: var(--c-cream-mid); }
-::-webkit-scrollbar-thumb   { background: var(--c-primary-lt); border-radius: var(--r-full); }
+::-webkit-scrollbar-thumb   { background: var(--c-gold-muted); border-radius: var(--r-full); }
 ::-webkit-scrollbar-thumb:hover { background: var(--c-primary); }
 ::selection { background: var(--c-blush); color: var(--c-primary-dk); }
 
@@ -132,14 +143,22 @@ p  { color: var(--c-text-mid); line-height: 1.85; }
 
 .text-script {
   font-family: var(--f-script);
-  font-weight: 700;
-  color: var(--c-primary);
+  font-weight: 400;
+  background: linear-gradient(135deg, var(--c-gold-lt) 0%, var(--c-gold) 22%, var(--c-gold-lt) 42%, var(--c-gold-dk) 62%, var(--c-gold) 80%, var(--c-gold-lt) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }
 
 .text-script-gold {
   font-family: var(--f-script);
-  font-weight: 700;
-  color: var(--c-gold-dk);
+  font-weight: 400;
+  background: linear-gradient(135deg, var(--c-gold-lt) 0%, var(--c-gold) 22%, var(--c-gold-lt) 42%, var(--c-gold-dk) 62%, var(--c-gold) 80%, var(--c-gold-lt) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }
 
 .section-tag {
@@ -155,11 +174,11 @@ p  { color: var(--c-text-mid); line-height: 1.85; }
   border-radius: var(--r-full);
   margin-bottom: var(--s-5);
   background: var(--c-blush-lt);
-  color: var(--c-primary);
+  color: var(--c-gold-dk);
 }
 
 .tag--bodas   { background: var(--c-gold-bg);   color: var(--c-gold-dk); }
-.tag--quince  { background: var(--c-blush-lt);  color: var(--c-rose); }
+.tag--quince  { background: var(--c-blush-lt);  color: var(--c-gold-dk); }
 .tag--light   { background: rgba(255,255,255,0.12); color: rgba(255,255,255,0.75); }
 
 .section-header {
